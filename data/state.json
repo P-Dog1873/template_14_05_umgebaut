@@ -2,7 +2,7 @@
  "version": 1,
  "shops": {
   "bambulab": {
-   "laeufe": 158,
+   "laeufe": 159,
    "ausfaelle": 0,
    "produkte": {
     "581025672340709385|USD": {
@@ -1097,6 +1097,13 @@
       },
       {
        "datum": "2026-12-12",
+       "jetzt": 164900,
+       "vorher": 174900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-13",
        "jetzt": 164900,
        "vorher": 174900,
        "rabatt": 6,
@@ -2291,6 +2298,13 @@
       },
       {
        "datum": "2026-12-12",
+       "jetzt": 144900,
+       "vorher": 154900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-13",
        "jetzt": 144900,
        "vorher": 154900,
        "rabatt": 6,
@@ -3565,6 +3579,13 @@
        "vorher": 199900,
        "rabatt": 5,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-13",
+       "jetzt": 190500,
+       "vorher": 199900,
+       "rabatt": 5,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 184900,
@@ -3671,7 +3692,7 @@
    }
   },
   "reichelt": {
-   "laeufe": 158,
+   "laeufe": 159,
    "ausfaelle": 0,
    "produkte": {
     "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245#3ddruckerbambulabh2d|EUR": {
@@ -4773,6 +4794,13 @@
       },
       {
        "datum": "2026-12-12",
+       "jetzt": 149900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-13",
        "jetzt": 149900,
        "vorher": null,
        "rabatt": null,
@@ -5944,6 +5972,13 @@
        "vorher": null,
        "rabatt": null,
        "verfuegbar": "vorbestellung"
+      },
+      {
+       "datum": "2026-12-13",
+       "jetzt": 169900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "vorbestellung"
       }
      ],
      "bestpreis": 159900,
@@ -6039,7 +6074,7 @@
    "kampagnen": {}
   }
  },
- "letzterLauf": "2026-12-13T07:01:47.457Z",
+ "letzterLauf": "2026-12-13T20:15:58.760Z",
  "tiefstpreise": {
   "combo|USD": {
    "klasse": "combo",
