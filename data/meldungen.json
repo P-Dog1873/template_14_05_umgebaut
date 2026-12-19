@@ -1,6 +1,18 @@
 {
  "datum": "2026-12-19",
- "meldungen": [],
+ "meldungen": [
+  {
+   "typ": "ausfall",
+   "shop": "reichelt",
+   "url": "https://www.reichelt.de/de/de/shop/suche/bambu%20lab%20h2d",
+   "titel": "reichelt: liefert seit 3 Laeufen keine Preise",
+   "gruende": [
+    "Der Shop blockt die Abfrage, hat die Seite umgebaut oder fuehrt das Geraet nicht mehr.",
+    "Die anderen Shops laufen normal weiter."
+   ],
+   "produkte": []
+  }
+ ],
  "uebersicht": [
   {
    "shop": "Bambu Lab Store (US-Ansicht)",
