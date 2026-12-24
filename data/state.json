@@ -2,7 +2,7 @@
  "version": 1,
  "shops": {
   "bambulab": {
-   "laeufe": 180,
+   "laeufe": 181,
    "ausfaelle": 0,
    "produkte": {
     "581025672340709385|USD": {
@@ -1262,6 +1262,13 @@
        "vorher": 174900,
        "rabatt": 6,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-24",
+       "jetzt": 164900,
+       "vorher": 174900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 159900,
@@ -1269,7 +1276,7 @@
      "gemeldeterPreis": null,
      "letzterRabatt": 6,
      "verfuegbar": "ja",
-     "zuletztGesehen": "2026-12-23"
+     "zuletztGesehen": "2026-12-24"
     },
     "581025672340709390|USD": {
      "name": "Bambu Lab H2D - H2D Laser Full Combo / 10W",
@@ -2610,6 +2617,13 @@
        "vorher": 154900,
        "rabatt": 6,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-24",
+       "jetzt": 144900,
+       "vorher": 154900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 139900,
@@ -2617,7 +2631,7 @@
      "gemeldeterPreis": null,
      "letzterRabatt": 6,
      "verfuegbar": "ja",
-     "zuletztGesehen": "2026-12-23"
+     "zuletztGesehen": "2026-12-24"
     },
     "622679274382356483|USD": {
      "name": "Bambu Lab H2D - H2D AMS Combo / Dual AMS 2 Pro Bundle",
@@ -3153,14 +3167,21 @@
        "vorher": 174900,
        "rabatt": 16,
        "verfuegbar": "nein"
+      },
+      {
+       "datum": "2026-12-24",
+       "jetzt": 146900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 146900,
      "bestpreisDatum": "2026-09-26",
      "gemeldeterPreis": null,
-     "letzterRabatt": 16,
-     "verfuegbar": "nein",
-     "zuletztGesehen": "2026-10-27"
+     "letzterRabatt": null,
+     "verfuegbar": "ja",
+     "zuletztGesehen": "2026-12-24"
     },
     "789701328019398658|USD": {
      "name": "Bambu Lab H2D - H2D AMS Combo / Print More Bundle",
@@ -4027,6 +4048,13 @@
        "vorher": 199900,
        "rabatt": 5,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-24",
+       "jetzt": 190500,
+       "vorher": 199900,
+       "rabatt": 5,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 184900,
@@ -4034,7 +4062,7 @@
      "gemeldeterPreis": null,
      "letzterRabatt": 5,
      "verfuegbar": "ja",
-     "zuletztGesehen": "2026-12-23"
+     "zuletztGesehen": "2026-12-24"
     },
     "580960531357356041|CAD": {
      "name": "Bambu Lab H2D - H2D / standard",
@@ -4120,7 +4148,7 @@
      "code": null,
      "aktion": null,
      "seit": "2026-12-01",
-     "zuletzt": "2026-12-23"
+     "zuletzt": "2026-12-24"
     },
     "flashsale|40": {
      "text": "Flash Sale Starts in -- D -- H -- M -- S Up to 40% OFF Motion-Activated Sound and Light Props Kit From $42.00 USD Typical Price: $60.00",
@@ -4134,7 +4162,7 @@
   },
   "reichelt": {
    "laeufe": 177,
-   "ausfaelle": 0,
+   "ausfaelle": 1,
    "produkte": {
     "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245#3ddruckerbambulabh2d|EUR": {
      "name": "3D Drucker, Bambu Lab H2D",
@@ -6767,7 +6795,7 @@
    "kampagnen": {}
   }
  },
- "letzterLauf": "2026-12-23T22:06:59.313Z",
+ "letzterLauf": "2026-12-24T12:45:13.938Z",
  "tiefstpreise": {
   "combo|USD": {
    "klasse": "combo",

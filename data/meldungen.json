@@ -1,6 +1,28 @@
 {
- "datum": "2026-12-23",
- "meldungen": [],
+ "datum": "2026-12-24",
+ "meldungen": [
+  {
+   "typ": "verfuegbar",
+   "shop": "Bambu Lab Store (US-Ansicht)",
+   "url": "https://us.store.bambulab.com/products/refurbished-bambu-lab-h2d-3d-printer?id=776282589202808834",
+   "titel": "Bambu Lab Store (US-Ansicht): [Refurbished] Bambu Lab H2D 3D Printer - H2D AMS Combo wieder lieferbar",
+   "gruende": [
+    "Wieder lieferbar (vorher: nicht lieferbar)",
+    "Preise des US-Shops - der Runner steht in den USA. Als Fruehwarnung brauchbar, weil Bambu seine Aktionen global faehrt."
+   ],
+   "produkte": [
+    {
+     "name": "[Refurbished] Bambu Lab H2D 3D Printer - H2D AMS Combo",
+     "jetzt": "1.469,00 USD",
+     "vorher": null,
+     "rabatt": null,
+     "bestpreis": "1.469,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/refurbished-bambu-lab-h2d-3d-printer?id=776282589202808834"
+    }
+   ]
+  }
+ ],
  "uebersicht": [
   {
    "shop": "Bambu Lab Store (US-Ansicht)",
@@ -31,29 +53,15 @@
      "bestpreis": "1.399,00 USD",
      "verfuegbar": "ja",
      "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709400"
-    }
-   ]
-  },
-  {
-   "shop": "reichelt",
-   "produkte": [
-    {
-     "name": "3D Drucker, Bambu Lab H2D",
-     "jetzt": "1.499,00 EUR",
-     "vorher": null,
-     "rabatt": null,
-     "bestpreis": "1.399,00 EUR",
-     "verfuegbar": "ja",
-     "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245"
     },
     {
-     "name": "3D Drucker, Bambu Lab H2D AMS Combo",
-     "jetzt": "1.699,00 EUR",
+     "name": "[Refurbished] Bambu Lab H2D 3D Printer - H2D AMS Combo",
+     "jetzt": "1.469,00 USD",
      "vorher": null,
      "rabatt": null,
-     "bestpreis": "1.599,00 EUR",
-     "verfuegbar": "vorbestellung",
-     "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d_ams_combo-401246"
+     "bestpreis": "1.469,00 USD",
+     "verfuegbar": "ja",
+     "url": "https://us.store.bambulab.com/products/refurbished-bambu-lab-h2d-3d-printer?id=776282589202808834"
     }
    ]
   }
