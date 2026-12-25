@@ -1,21 +1,17 @@
 const L=require('./lib.js');const s=require('./data/state.json');
 (async()=>{
- const v=Object.values(s.listings);const t={};let shown={};
- for(const x of v){const r=await L.get('https://www.kleinanzeigen.de'+x.href);const h=r.html||'';
-  const d=parse(h,x.id);
-  const h1=(h.match(/<h1[^>]*id="viewad-title"[\s\S]*?<\/h1>/)||[''])[0];
-  const lab=[...h1.matchAll(/<span([^>]*)>([^<]*)/g)].map(m=>(/is-hidden|hidden/.test(m[1])?'-':'+')+m[2].trim()).join(',');
-  const own=(r.url||'').includes(x.id);
-  const w=['Gelöscht','nicht mehr verfügbar','adExpired','is-sold','pvap-ad-status','pvap-reserved'].filter(k=>h.includes(k)).join('/');
-  const contact=/id="viewad-contact-button|viewad-contact-form|contact-form/i.test(h);
-  const k=[r.status,own?'eigeneURL':'umgeleitet',d&&d.gone?'gone':'',d&&d.title?'titel':'keinTitel',lab,w,contact?'kontakt':'keinKontakt'].join(' | ');
-  (t[k]=t[k]||[]).push(x);
-  if(!shown[k]){shown[k]=1;console.log('BEISPIEL',k,'\n ',x.href,'->',r.url,'\n  h1:',h1.replace(/\s+/g,' ').slice(0,700),'\n  title:',(h.match(/<title>[\s\S]*?<\/title>/)||[''])[0].replace(/\s+/g,' ').slice(0,200));}
-  await L.sleep(300);}
- for(const k in t)console.log('ANZAHL',t[k].length,k,'| in Liste gewesen zuletzt:',t[k].slice(0,3).map(x=>x.id).join(','));
- const {ads,roh}=await L.crawlLists(3,()=>{});console.log('CRAWL',roh,ads.length);
- const ids=new Set(ads.map(a=>a.id));for(const k in t)console.log('imCrawl',t[k].filter(x=>ids.has(x.id)).length,'von',t[k].length,k);
- const alle=await L.get('https://www.kleinanzeigen.de/s-bambu-lab-h2d/k0');const m=alle.html.match(/[\d.\s-]+von\s+[\d.]+\s+Ergebnis[^<]*/);console.log('Trefferzahl laut Seite:',m&&m[0]);
- const a2=await L.get('https://www.kleinanzeigen.de/s-anzeige:angebote/preis:500:/h2d/k0');const m2=a2.html.match(/[\d.\s-]+von\s+[\d.]+[^<]{0,80}/);console.log('Trefferzahl h2d ab 500:',m2&&m2[0]);
+ const {ads}=await L.crawlLists(3,()=>{});const ids=new Set(ads.map(a=>a.id));
+ const g={live:[],alt:[]};
+ for(const x of Object.values(s.listings)){const r=await L.get('https://www.kleinanzeigen.de'+x.href);const h=r.html||'';if(!h.includes('viewad-title'))continue;
+  const ctx=[...h.matchAll(/adExpired/g)].map(m=>h.slice(Math.max(0,m.index-60),m.index+60).replace(/\s+/g,' '));
+  const toks=new Set((h.match(/[A-Za-z_][\w-]{3,40}["']?\s*[:=]\s*["']?(?:true|false|[A-Z_]{4,20}|\d{1,2})\b/g)||[]).map(t=>t.replace(/["'\s]/g,'')));
+  for(const c of h.match(/class="[^"]*"/g)||[])for(const k of c.slice(7,-1).split(/\s+/))toks.add('.'+k);
+  for(const c of h.match(/id="[a-z-]+"/g)||[])toks.add(c);
+  const e=h.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/<[^>]+>/g,'\n').split('\n').map(z=>z.trim()).filter(z=>z&&z.length<120);for(const z of e)toks.add('T:'+z);
+  g[ids.has(x.id)?'live':'alt'].push({x,ctx,toks,p:L.parseDetail(h,x.id)});await L.sleep(300);}
+ console.log('LIVE',g.live.length,'ALT',g.alt.length);
+ for(const k of ['live','alt']){const c={};for(const e of g[k]){const q=e.ctx.join(' ## ');c[q]=(c[q]||0)+1}console.log('CTX',k,JSON.stringify(c).slice(0,1500));}
+ const f=(a,t)=>a.filter(e=>e.toks.has(t)).length/a.length;const all=new Set();for(const e of [...g.live,...g.alt])for(const t of e.toks)all.add(t);
+ console.log('UNTERSCHIEDE');[...all].map(t=>[t,f(g.live,t),f(g.alt,t)]).filter(q=>Math.abs(q[1]-q[2])>.55).sort((a,b)=>Math.abs(b[1]-b[2])-Math.abs(a[1]-a[2])).slice(0,60).forEach(q=>console.log('DIFF',q[0],q[1].toFixed(2),q[2].toFixed(2)));
+ for(const k of ['live','alt'])for(const e of g[k].slice(0,11))console.log('BSP',k,e.x.id,e.x.erstGesehen,e.x.inseratDatum,e.p.datum,e.p.preis,e.p.title);
 })();
-function parse(h,id){return L.parseDetail(h,id)}
