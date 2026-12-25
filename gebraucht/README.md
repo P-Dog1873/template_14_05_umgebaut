@@ -35,6 +35,9 @@ Anzeigentext — „Der Drucker hat aktuell 418 Stunden auf der Uhr", „4530h",
 4. **Fortschreiben.** Wie beim F900R: eine Anzeige gilt erst als verschwunden,
    wenn sie zwei Läufe in Folge fehlt — nach einer Preisänderung ist sie kurz
    nicht abrufbar. Daraus ergibt sich die Standzeit.
+   Kennzeichnet Kleinanzeigen sie selbst als gelöscht (`showDeletedVeil`), zählt
+   das sofort. Lief der Scan mehr als drei Tage nicht, bleibt die Standzeit der
+   inzwischen verschwundenen Anzeigen leer, weil der Zeitpunkt unbekannt ist.
 
 ## Die Kalkulation mit Druckstunden
 

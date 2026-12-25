@@ -171,7 +171,7 @@ if (weg.length >= 3) {
   w('');
 } else {
   const offen = all.filter(x => !x.weg && x.fehlendSeit).length;
-  w('_Noch zu wenige verschwundene Anzeigen für belastbare Laufzeiten (' + weg.length + ' bestätigt, ' + offen + ' im Verdacht). Eine Anzeige gilt erst als weg, wenn sie zwei Scans in Folge fehlt._');
+  w('_Noch zu wenige verschwundene Anzeigen für belastbare Laufzeiten (' + weg.length + ' bestätigt, ' + offen + ' im Verdacht). Eine Anzeige gilt als weg, wenn Kleinanzeigen sie als gelöscht kennzeichnet oder sie zwei Scans in Folge fehlt._');
   w('');
 }
 const alter = comboAktiv.map(x => { const d = dParse(x.inseratDatum); return d ? tage(d, HEUTE) : null; }).filter(v => v != null && v >= 0 && v < 400);
