@@ -16,6 +16,10 @@ const MELD = path.join(DATA, 'meldungen.json');
 const ALARM_ABWEICHUNG = -0.07;
 const ALARM_RESTWERT_MAX = 0.80;
 
+// So viele Tage darf der letzte erfolgreiche Lauf her sein, damit er noch als
+// Massstab taugt: fuer die Teilblockade-Pruefung und fuer Standzeiten.
+const LUECKE_MAX_TAGE = 3;
+
 const today = () => new Date().toISOString().slice(0, 10);
 const log = m => console.log('[' + new Date().toISOString().slice(11, 19) + '] ' + m);
 
@@ -64,8 +68,14 @@ async function main() {
     console.error('ABBRUCH: keine einzige Anzeige gefunden - vermutlich blockiert oder Seitenstruktur geaendert.');
     process.exit(2);
   }
-  if (letzterLauf && letzterLauf.aktiv >= 5 && ads.length < letzterLauf.aktiv * 0.4) {
-    console.error('ABBRUCH: nur ' + ads.length + ' Drucker gefunden, zuletzt ' + letzterLauf.aktiv + '. Sieht nach Teilblockade aus - Zustand bleibt unveraendert.');
+  // Teilblockade: Treffer gegen Treffer vergleichen, nicht gegen den Bestand.
+  // Der Bestand enthaelt auch Anzeigen, die die Suche nicht (mehr) zeigt, und
+  // waechst dem Crawl davon - dann braeche jeder Lauf ab. Nach einer Luecke
+  // gilt der alte Wert nicht mehr, sonst sperrt sich der Scan dauerhaft aus.
+  const lueckeTage = letzterLauf ? Math.round((new Date(T) - new Date(letzterLauf.datum)) / 86400000) : 0;
+  const vorher = letzterLauf && letzterLauf.gefunden;
+  if (vorher >= 5 && lueckeTage <= LUECKE_MAX_TAGE && ads.length < vorher * 0.4) {
+    console.error('ABBRUCH: nur ' + ads.length + ' Drucker gefunden, im letzten Lauf ' + vorher + '. Sieht nach Teilblockade aus - Zustand bleibt unveraendert.');
     process.exit(2);
   }
 
@@ -128,11 +138,14 @@ async function main() {
     if (!cur) continue;
     if (v.gone || !v.title) {
       // Eine einzelne Abwesenheit ist nur ein Verdacht - nach einer
-      // Preisaenderung ist eine Anzeige kurz nicht abrufbar.
-      if (!cur.fehlendSeit) {
+      // Preisaenderung ist eine Anzeige kurz nicht abrufbar. Sagt die Seite
+      // selbst "geloescht", braucht es keine zweite Bestaetigung.
+      if (!cur.fehlendSeit && !v.geloescht) {
         cur.fehlendSeit = T;
+        cur.zeitUnklar = lueckeTage > LUECKE_MAX_TAGE;
         verdacht++;
-      } else if (cur.fehlendSeit < T) {
+      } else if (v.geloescht || cur.fehlendSeit < T) {
+        if (!cur.fehlendSeit) { cur.fehlendSeit = T; cur.zeitUnklar = lueckeTage > LUECKE_MAX_TAGE; }
         cur.weg = true;
         cur.wegSeit = cur.fehlendSeit;
         cur.wegNach = Math.round((new Date(cur.fehlendSeit) - new Date(cur.erstGesehen)) / 86400000);
@@ -142,7 +155,10 @@ async function main() {
           const d = Math.round((new Date(cur.fehlendSeit) - new Date(m[3] + '-' + m[2] + '-' + m[1])) / 86400000);
           if (d >= 0 && d < 400) cur.standzeit = d;
         }
-        log('  - weg nach ' + (cur.standzeit != null ? cur.standzeit : cur.wegNach) + ' Tagen: ' + cur.preisAktuell + ' EUR  ' + (cur.titel || '').slice(0, 60));
+        // Lief der Scan laenger nicht, ist offen, wann die Anzeige verschwand:
+        // lieber keine Standzeit als eine um Wochen zu lange.
+        if (cur.zeitUnklar) { cur.standzeit = null; cur.wegNach = null; }
+        log('  - weg nach ' + (cur.standzeit ?? cur.wegNach ?? '?') + ' Tagen: ' + cur.preisAktuell + ' EUR  ' + (cur.titel || '').slice(0, 60));
         wegNeu++;
       }
     } else if (!L.istH2D(v.title)) {
@@ -159,7 +175,7 @@ async function main() {
   }
 
   const aktivGesamt = Object.values(st.listings).filter(x => !x.weg).length;
-  const eintrag = { datum: T, aktiv: aktivGesamt, neu: neu, verschwunden: wegNeu, preisAenderungen: preisAenderungen, verdacht: verdacht, wiederDa: wiederDa };
+  const eintrag = { datum: T, gefunden: ads.length, aktiv: aktivGesamt, neu: neu, verschwunden: wegNeu, preisAenderungen: preisAenderungen, verdacht: verdacht, wiederDa: wiederDa };
   const idx = st.runs.findIndex(r => r.datum === T);
   if (idx >= 0) {
     eintrag.neu += st.runs[idx].neu;

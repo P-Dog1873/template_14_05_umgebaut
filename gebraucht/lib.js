@@ -215,6 +215,10 @@ function alterMonate(text, heute) {
 function parseDetail(html, id) {
   if (!html) return null;
   if (/Diese Anzeige ist leider nicht mehr verf|Anzeige nicht mehr verf.gbar|wurde gel.scht/i.test(html)) return { id: id, gone: true };
+  // Geloeschte Anzeigen liefert Kleinanzeigen weiter mit Status 200, Titel und
+  // Preis aus - nur ein Schleier liegt darueber. Im Quelltext verraet ihn
+  // dieser Schalter; ohne ihn gelten verkaufte Drucker ewig als aktiv.
+  if (/showDeletedVeil\s*:\s*true/.test(html)) return { id: id, gone: true, geloescht: true };
 
   const seg = (startId, len) => {
     let i = html.indexOf('id="' + startId + '"');
