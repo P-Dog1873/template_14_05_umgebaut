@@ -41,11 +41,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3486031884": {
    "id": "3486031884",
@@ -88,18 +89,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3504051701": {
    "id": "3504051701",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro und Lasermodul 10 W NEU | Händler",
+   "titel": "Bambu H2D Laser Full Combo AMS 2 Pro 10W NEU | Händler",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-und-lasermodul-10-w-neu-haendler/3504051701-168-8376",
    "erstGesehen": "2026-10-20",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "05.10.2026",
    "preisErst": 2649,
    "preisAktuell": 2649,
@@ -143,10 +145,10 @@
   },
   "3504052481": {
    "id": "3504052481",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro und Lasermodul 40 W NEU | Händler",
+   "titel": "Bambu H2D Laser Full Combo AMS 2 Pro 40W NEU | Händler",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-und-lasermodul-40-w-neu-haendler/3504052481-168-8376",
    "erstGesehen": "2026-10-20",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "05.10.2026",
    "preisErst": 3119,
    "preisAktuell": 3119,
@@ -237,11 +239,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3527631832": {
    "id": "3527631832",
@@ -284,11 +287,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3530427146": {
    "id": "3530427146",
@@ -334,8 +338,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3534292346": {
    "id": "3534292346",
@@ -385,8 +390,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3543519066": {
    "id": "3543519066",
@@ -433,11 +439,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3547069883": {
    "id": "3547069883",
@@ -482,7 +489,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3549246990": {
    "id": "3549246990",
@@ -528,8 +537,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3549767857": {
    "id": "3549767857",
@@ -576,8 +586,9 @@
    "wegSeit": null,
    "wegNach": null,
    "gemeldetBei": 1300,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3549832062": {
    "id": "3549832062",
@@ -623,8 +634,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3549961655": {
    "id": "3549961655",
@@ -671,9 +683,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3549975962": {
    "id": "3549975962",
@@ -723,8 +738,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3551044870": {
    "id": "3551044870",
@@ -769,7 +785,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3552618793": {
    "id": "3552618793",
@@ -819,8 +837,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3552708912": {
    "id": "3552708912",
@@ -866,8 +885,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3552978013": {
    "id": "3552978013",
@@ -914,8 +934,9 @@
    "wegSeit": null,
    "wegNach": null,
    "gemeldetBei": 1299,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3553296166": {
    "id": "3553296166",
@@ -965,8 +986,9 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3553479947": {
    "id": "3553479947",
@@ -1013,11 +1035,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3553873137": {
    "id": "3553873137",
@@ -1062,14 +1085,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3553875556": {
    "id": "3553875556",
    "titel": "Bambu Lab H2D mit 40W Laser & AMS 2 Pro mit Restgarantie",
    "href": "/s-anzeige/bambu-lab-h2d-mit-40w-laser-ams-2-pro-mit-restgarantie/3553875556-228-25994",
    "erstGesehen": "2026-10-27",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "27.10.2026",
    "preisErst": 2000,
    "preisAktuell": 2000,
@@ -1116,7 +1141,7 @@
    "titel": "Bambu Lab H2D Combo inkl. AMS – Top Zustand – unter 140 Stunden.",
    "href": "/s-anzeige/bambu-lab-h2d-combo-inkl-ams-top-zustand-unter-140-stunden-/3554600657-168-558",
    "erstGesehen": "2026-10-28",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "28.10.2026",
    "preisErst": 1200,
    "preisAktuell": 1200,
@@ -1207,15 +1232,16 @@
    "weg": false,
    "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3556177782": {
    "id": "3556177782",
    "titel": "Bambu Lab H2D",
    "href": "/s-anzeige/bambu-lab-h2d/3556177782-225-17478",
    "erstGesehen": "2026-10-30",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "30.10.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -1306,11 +1332,12 @@
     "zubehoer": true,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3558367752": {
    "id": "3558367752",
@@ -1355,7 +1382,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3558399190": {
    "id": "3558399190",
@@ -1400,7 +1429,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3558481216": {
    "id": "3558481216",
@@ -1443,9 +1474,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3559905141": {
    "id": "3559905141",
@@ -1488,21 +1522,22 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560119412": {
    "id": "3560119412",
    "titel": "Bambu Lab H2D – gepflegt & regelmäßig gewartet – Abholung",
    "href": "/s-anzeige/bambu-lab-h2d-gepflegt-regelmaessig-gewartet-abholung/3560119412-225-23266",
    "erstGesehen": "2026-11-03",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "02.11.2026",
    "preisErst": 1150,
-   "preisAktuell": 1100,
+   "preisAktuell": 1000,
    "preisVerlauf": [
     {
      "d": "2026-11-03",
@@ -1511,6 +1546,10 @@
     {
      "d": "2026-11-07",
      "p": 1100
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1000
     }
    ],
    "vb": true,
@@ -1518,7 +1557,7 @@
    "stunden": null,
    "stundenArt": null,
    "stundenText": null,
-   "alterMonate": 17,
+   "alterMonate": 18,
    "klasse": "basis",
    "ams": 0,
    "laserW": null,
@@ -1635,101 +1674,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
-  },
-  "3560779218": {
-   "id": "3560779218",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro 10 W NEU | Händler",
-   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-10-w-neu-haendler/3560779218-249-8376",
-   "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
-   "inseratDatum": "03.11.2026",
-   "preisErst": 3119,
-   "preisAktuell": 3119,
-   "preisVerlauf": [
-    {
-     "d": "2026-11-04",
-     "p": 3119
-    }
-   ],
-   "vb": false,
-   "zustand": "Neu",
-   "stunden": null,
-   "stundenArt": null,
-   "stundenText": null,
-   "alterMonate": null,
-   "klasse": "laser",
-   "ams": 1,
-   "laserW": 10,
-   "mehrereDrucker": false,
-   "neuware": true,
-   "defekt": false,
-   "ort": "74629 Baden-Württemberg - Pfedelbach",
-   "plz": "74629",
-   "gewerblich": true,
-   "beigaben": {
-    "rechnung": true,
-    "garantie": true,
-    "ovp": false,
-    "ersatzDuese": false,
-    "druckplatten": false,
-    "filament": false,
-    "filter": false,
-    "zubehoer": false,
-    "versand": false
-   },
-   "weg": false,
-   "wegSeit": null,
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
-  },
-  "3560779749": {
-   "id": "3560779749",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro 40 W NEU | Händler",
-   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-40-w-neu-haendler/3560779749-249-8376",
-   "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
-   "inseratDatum": "03.11.2026",
-   "preisErst": 3599,
-   "preisAktuell": 3599,
-   "preisVerlauf": [
-    {
-     "d": "2026-11-04",
-     "p": 3599
-    }
-   ],
-   "vb": false,
-   "zustand": "Neu",
-   "stunden": null,
-   "stundenArt": null,
-   "stundenText": null,
-   "alterMonate": null,
-   "klasse": "laser",
-   "ams": 1,
-   "laserW": 40,
-   "mehrereDrucker": false,
-   "neuware": true,
-   "defekt": false,
-   "ort": "74629 Baden-Württemberg - Pfedelbach",
-   "plz": "74629",
-   "gewerblich": true,
-   "beigaben": {
-    "rechnung": true,
-    "garantie": true,
-    "ovp": false,
-    "ersatzDuese": false,
-    "druckplatten": false,
-    "filament": false,
-    "filter": false,
-    "zubehoer": false,
-    "versand": false
-   },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true
   },
   "3560827519": {
    "id": "3560827519",
@@ -1776,11 +1723,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560876891": {
    "id": "3560876891",
@@ -1827,9 +1775,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3560899923": {
    "id": "3560899923",
@@ -1872,11 +1823,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560901346": {
    "id": "3560901346",
@@ -1919,12 +1871,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1200
+   "gemeldetBei": 1200,
+   "zeitUnklar": true
   },
   "3560904159": {
    "id": "3560904159",
@@ -1967,18 +1920,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560916603": {
    "id": "3560916603",
    "titel": "Bambulab H2D + 1 oder 2 AMS2 Pro 3D Drucker 950h",
    "href": "/s-anzeige/bambulab-h2d-1-oder-2-ams2-pro-3d-drucker-950h/3560916603-225-3353",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "03.11.2026",
    "preisErst": 1250,
    "preisAktuell": 1250,
@@ -2059,18 +2013,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560941476": {
    "id": "3560941476",
    "titel": "Bambu Lab H2D 3D-Drucker Set mit 2x AMS",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-set-mit-2x-ams/3560941476-168-2197",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "03.11.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -2153,18 +2108,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560966687": {
    "id": "3560966687",
    "titel": "Bambulab H2D combo",
    "href": "/s-anzeige/bambulab-h2d-combo/3560966687-168-1642",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "03.11.2026",
    "preisErst": 1700,
    "preisAktuell": 1700,
@@ -2247,11 +2203,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3560992637": {
    "id": "3560992637",
@@ -2298,11 +2255,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561012887": {
    "id": "3561012887",
@@ -2349,11 +2307,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561043468": {
    "id": "3561043468",
@@ -2396,19 +2355,20 @@
     "zubehoer": false,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1350
+   "gemeldetBei": 1350,
+   "zeitUnklar": true
   },
   "3561155367": {
    "id": "3561155367",
    "titel": "Bambu Lab H2D Laser Combo 40W mit AMS 2 Pro, AMS HT",
    "href": "/s-anzeige/bambu-lab-h2d-laser-combo-40w-mit-ams-2-pro-ams-ht/3561155367-168-4625",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "04.11.2026",
    "preisErst": 2750,
    "preisAktuell": 2750,
@@ -2455,7 +2415,7 @@
    "titel": "Bambulab H2D 3D Drucker plus 2 AMS und Zubehör",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker-plus-2-ams-und-zubehoer/3561200137-168-4801",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "04.11.2026",
    "preisErst": 1800,
    "preisAktuell": 1800,
@@ -2542,9 +2502,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3561288495": {
    "id": "3561288495",
@@ -2587,11 +2550,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561484558": {
    "id": "3561484558",
@@ -2634,11 +2598,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561526137": {
    "id": "3561526137",
@@ -2685,11 +2650,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561568836": {
    "id": "3561568836",
@@ -2736,11 +2702,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561612277": {
    "id": "3561612277",
@@ -2783,12 +2750,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1180
+   "gemeldetBei": 1180,
+   "zeitUnklar": true
   },
   "3561626895": {
    "id": "3561626895",
@@ -2855,11 +2823,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561644880": {
    "id": "3561644880",
@@ -2902,11 +2871,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561649111": {
    "id": "3561649111",
@@ -2953,12 +2923,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1300
+   "gemeldetBei": 1300,
+   "zeitUnklar": true
   },
   "3561689198": {
    "id": "3561689198",
@@ -3001,11 +2972,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561806680": {
    "id": "3561806680",
@@ -3048,11 +3020,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3561913380": {
    "id": "3561913380",
@@ -3095,9 +3068,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3561920212": {
    "id": "3561920212",
@@ -3148,11 +3124,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562016503": {
    "id": "3562016503",
@@ -3195,11 +3172,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562088308": {
    "id": "3562088308",
@@ -3246,18 +3224,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562126991": {
    "id": "3562126991",
    "titel": "Bambulab H2D mit 2 AMS",
    "href": "/s-anzeige/bambulab-h2d-mit-2-ams/3562126991-225-4867",
    "erstGesehen": "2026-11-05",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "05.11.2026",
    "preisErst": 1700,
    "preisAktuell": 1700,
@@ -3340,12 +3319,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1199
+   "gemeldetBei": 1199,
+   "zeitUnklar": true
   },
   "3562350318": {
    "id": "3562350318",
@@ -3392,11 +3372,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562365422": {
    "id": "3562365422",
@@ -3439,9 +3420,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3562410564": {
    "id": "3562410564",
@@ -3484,11 +3468,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562530975": {
    "id": "3562530975",
@@ -3531,9 +3516,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3562561968": {
    "id": "3562561968",
@@ -3576,9 +3564,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3562587070": {
    "id": "3562587070",
@@ -3621,11 +3612,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562638293": {
    "id": "3562638293",
@@ -3668,11 +3660,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562649659": {
    "id": "3562649659",
@@ -3715,12 +3708,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1150,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562773362": {
    "id": "3562773362",
@@ -3767,11 +3761,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562892809": {
    "id": "3562892809",
@@ -3814,11 +3809,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3562940716": {
    "id": "3562940716",
@@ -3865,11 +3861,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563074242": {
    "id": "3563074242",
@@ -3959,11 +3956,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563094161": {
    "id": "3563094161",
@@ -4006,11 +4004,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563329212": {
    "id": "3563329212",
@@ -4053,11 +4052,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563508030": {
    "id": "3563508030",
@@ -4104,11 +4104,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563518116": {
    "id": "3563518116",
@@ -4155,11 +4156,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563612861": {
    "id": "3563612861",
@@ -4202,11 +4204,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563789989": {
    "id": "3563789989",
@@ -4253,11 +4256,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563795945": {
    "id": "3563795945",
@@ -4300,11 +4304,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563873911": {
    "id": "3563873911",
@@ -4351,11 +4356,12 @@
     "zubehoer": true,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563881620": {
    "id": "3563881620",
@@ -4398,11 +4404,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3563908715": {
    "id": "3563908715",
@@ -4445,11 +4452,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3564053727": {
    "id": "3564053727",
@@ -4492,10 +4500,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "gemeldetBei": 1150
+   "gemeldetBei": 1150,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3564079471": {
    "id": "3564079471",
@@ -4538,11 +4549,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3564109035": {
    "id": "3564109035",
@@ -4589,11 +4601,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3564401798": {
    "id": "3564401798",
@@ -4636,18 +4649,19 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3564532197": {
    "id": "3564532197",
    "titel": "3D Drucker Bambulap H2D",
    "href": "/s-anzeige/3d-drucker-bambulap-h2d/3564532197-168-6272",
    "erstGesehen": "2026-11-08",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "07.11.2026",
    "preisErst": 2200,
    "preisAktuell": 2200,
@@ -4730,11 +4744,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3564744337": {
    "id": "3564744337",
@@ -4777,11 +4792,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3565411274": {
    "id": "3565411274",
@@ -4832,12 +4848,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
    "standzeit": null,
-   "gemeldetBei": 1290
+   "gemeldetBei": 1290,
+   "zeitUnklar": true
   },
   "3565566129": {
    "id": "3565566129",
@@ -4880,11 +4897,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3565586628": {
    "id": "3565586628",
@@ -4935,11 +4953,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566035590": {
    "id": "3566035590",
@@ -4986,11 +5005,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566043840": {
    "id": "3566043840",
@@ -5033,11 +5053,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566053708": {
    "id": "3566053708",
@@ -5080,67 +5101,11 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
-  },
-  "3566236632": {
-   "id": "3566236632",
-   "titel": "Bambu lap H2D 3D Drucker",
-   "href": "/s-anzeige/bambu-lap-h2d/3566236632-249-2170",
-   "erstGesehen": "2026-11-09",
-   "zuletztGesehen": "2026-11-19",
-   "inseratDatum": "09.11.2026",
-   "preisErst": 1900,
-   "preisAktuell": 1600,
-   "preisVerlauf": [
-    {
-     "d": "2026-11-09",
-     "p": 1900
-    },
-    {
-     "d": "2026-11-10",
-     "p": 1800
-    },
-    {
-     "d": "2026-11-15",
-     "p": 1650
-    },
-    {
-     "d": "2026-11-17",
-     "p": 1600
-    }
-   ],
-   "vb": true,
-   "zustand": "Sehr Gut",
-   "stunden": 930,
-   "stundenArt": "ca",
-   "stundenText": "wandfrei. . Hat ca. 930 Stunden Druck zeit",
-   "alterMonate": null,
-   "klasse": "combo-plus",
-   "ams": 2,
-   "laserW": null,
-   "mehrereDrucker": false,
-   "neuware": false,
-   "defekt": false,
-   "ort": "06449 Sachsen-Anhalt - Aschersleben",
-   "plz": "06449",
-   "gewerblich": false,
-   "beigaben": {
-    "rechnung": false,
-    "garantie": true,
-    "ovp": false,
-    "ersatzDuese": true,
-    "druckplatten": true,
-    "filament": false,
-    "filter": false,
-    "zubehoer": false,
-    "versand": false
-   },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
    "standzeit": null
   },
   "3566306286": {
@@ -5148,7 +5113,7 @@
    "titel": "Bambulab H2D 3D Drucker + AMS 2 Pro + AMS HT + Panda Station",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker-ams-2-pro-ams-ht-panda-station/3566306286-168-7677",
    "erstGesehen": "2026-11-09",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "09.11.2026",
    "preisErst": 1444,
    "preisAktuell": 1444,
@@ -5231,11 +5196,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566384706": {
    "id": "3566384706",
@@ -5278,9 +5244,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3566626704": {
    "id": "3566626704",
@@ -5327,9 +5296,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3566790403": {
    "id": "3566790403",
@@ -5376,11 +5348,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566848527": {
    "id": "3566848527",
@@ -5423,25 +5396,30 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3566959926": {
    "id": "3566959926",
    "titel": "Bambu Lab H2D + AMS 2 Pro, ca. 600 Std, top Zustand, mit OVP",
    "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-ca-600-std-top-zustand-mit-ovp/3566959926-168-22196",
    "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "09.11.2026",
    "preisErst": 1385,
-   "preisAktuell": 1385,
+   "preisAktuell": 1300,
    "preisVerlauf": [
     {
      "d": "2026-11-10",
      "p": 1385
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1300
     }
    ],
    "vb": true,
@@ -5481,7 +5459,7 @@
    "titel": "Bambu Lab H2D + 2× AMS HT + Cutting Kit + TPU Feeder",
    "href": "/s-anzeige/bambu-lab-h2d-2-ams-ht-cutting-kit-tpu-feeder/3567005617-168-2813",
    "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "09.11.2026",
    "preisErst": 1590,
    "preisAktuell": 1550,
@@ -5500,7 +5478,7 @@
    "stunden": 574,
    "stundenArt": "genau",
    "stundenText": "eit Januar 2026 . • 574 Druckstunden (siehe Foto",
-   "alterMonate": 10,
+   "alterMonate": 11,
    "klasse": "combo-plus",
    "ams": 1,
    "laserW": null,
@@ -5572,11 +5550,12 @@
     "zubehoer": false,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3567299834": {
    "id": "3567299834",
@@ -5619,102 +5598,11 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
-  },
-  "3567382336": {
-   "id": "3567382336",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro 10 W NEU | Händler",
-   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-10-w-neu-haendler/3567382336-249-8376",
-   "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-11-19",
-   "inseratDatum": "10.11.2026",
-   "preisErst": 3119,
-   "preisAktuell": 3119,
-   "preisVerlauf": [
-    {
-     "d": "2026-11-10",
-     "p": 3119
-    }
-   ],
-   "vb": false,
-   "zustand": "Neu",
-   "stunden": null,
-   "stundenArt": null,
-   "stundenText": null,
-   "alterMonate": null,
-   "klasse": "laser",
-   "ams": 1,
-   "laserW": 10,
-   "mehrereDrucker": false,
-   "neuware": true,
-   "defekt": false,
-   "ort": "74629 Baden-Württemberg - Pfedelbach",
-   "plz": "74629",
-   "gewerblich": true,
-   "beigaben": {
-    "rechnung": true,
-    "garantie": true,
-    "ovp": false,
-    "ersatzDuese": false,
-    "druckplatten": false,
-    "filament": false,
-    "filter": false,
-    "zubehoer": false,
-    "versand": false
-   },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
-  },
-  "3567382877": {
-   "id": "3567382877",
-   "titel": "Bambu Lab H2D Laser Full Combo mit AMS 2 Pro 40 W NEU | Händler",
-   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-40-w-neu-haendler/3567382877-249-8376",
-   "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-11-19",
-   "inseratDatum": "10.11.2026",
-   "preisErst": 3599,
-   "preisAktuell": 3599,
-   "preisVerlauf": [
-    {
-     "d": "2026-11-10",
-     "p": 3599
-    }
-   ],
-   "vb": false,
-   "zustand": "Neu",
-   "stunden": null,
-   "stundenArt": null,
-   "stundenText": null,
-   "alterMonate": null,
-   "klasse": "laser",
-   "ams": 1,
-   "laserW": 40,
-   "mehrereDrucker": false,
-   "neuware": true,
-   "defekt": false,
-   "ort": "74629 Baden-Württemberg - Pfedelbach",
-   "plz": "74629",
-   "gewerblich": true,
-   "beigaben": {
-    "rechnung": true,
-    "garantie": true,
-    "ovp": false,
-    "ersatzDuese": false,
-    "druckplatten": false,
-    "filament": false,
-    "filter": false,
-    "zubehoer": false,
-    "versand": false
-   },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null,
-   "fehlendSeit": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
    "standzeit": null
   },
   "3567391238": {
@@ -5758,11 +5646,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3567520651": {
    "id": "3567520651",
@@ -5805,11 +5694,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3567613790": {
    "id": "3567613790",
@@ -5852,11 +5742,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3567784303": {
    "id": "3567784303",
@@ -5899,9 +5790,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3567785300": {
    "id": "3567785300",
@@ -5944,33 +5838,38 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1200,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3567813956": {
    "id": "3567813956",
-   "titel": "Bambu Lab H2D | AMS 2 Pro + AMS | Cutting Kit | viel Zubehör OVP",
+   "titel": "Bambu Lab H2D + AMS 2 Pro Zubehör Optional",
    "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-ams-cutting-kit-viel-zubehoer-ovp/3567813956-242-21796",
    "erstGesehen": "2026-11-11",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "10.11.2026",
    "preisErst": 1649,
-   "preisAktuell": 1649,
+   "preisAktuell": 1249,
    "preisVerlauf": [
     {
      "d": "2026-11-11",
      "p": 1649
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1249
     }
    ],
    "vb": true,
    "zustand": null,
-   "stunden": 1440,
+   "stunden": 1535,
    "stundenArt": "genau",
-   "stundenText": "Druckstunden: 1.440 Stunden",
+   "stundenText": "Druckstunden: 1.535 Stunden",
    "alterMonate": null,
    "klasse": "combo",
    "ams": 1,
@@ -5989,7 +5888,7 @@
     "druckplatten": true,
     "filament": false,
     "filter": false,
-    "zubehoer": true,
+    "zubehoer": false,
     "versand": false
    },
    "weg": false,
@@ -6039,11 +5938,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568082777": {
    "id": "3568082777",
@@ -6094,11 +5994,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568119148": {
    "id": "3568119148",
@@ -6145,11 +6046,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568429745": {
    "id": "3568429745",
@@ -6192,12 +6094,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1000,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568706109": {
    "id": "3568706109",
@@ -6244,11 +6147,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568793458": {
    "id": "3568793458",
@@ -6291,11 +6195,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3568815411": {
    "id": "3568815411",
@@ -6338,11 +6243,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3569161536": {
    "id": "3569161536",
@@ -6385,11 +6291,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3569349992": {
    "id": "3569349992",
@@ -6436,9 +6343,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3569441350": {
    "id": "3569441350",
@@ -6481,11 +6391,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3569831303": {
    "id": "3569831303",
@@ -6528,11 +6439,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570016928": {
    "id": "3570016928",
@@ -6579,12 +6491,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1000,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570125662": {
    "id": "3570125662",
@@ -6631,11 +6544,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570352109": {
    "id": "3570352109",
@@ -6682,11 +6596,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570428902": {
    "id": "3570428902",
@@ -6733,11 +6648,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570487522": {
    "id": "3570487522",
@@ -6788,11 +6704,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570527384": {
    "id": "3570527384",
@@ -6835,12 +6752,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1250,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570642510": {
    "id": "3570642510",
@@ -6883,26 +6801,31 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1200,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3570655102": {
    "id": "3570655102",
    "titel": "Bambu Lab H2D 3D-Drucker inkl. AMS und AMS HT",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-inkl-ams-und-ams-ht/3570655102-168-7694",
    "erstGesehen": "2026-11-14",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "14.11.2026",
    "preisErst": 1550,
-   "preisAktuell": 1550,
+   "preisAktuell": 1450,
    "preisVerlauf": [
     {
      "d": "2026-11-14",
      "p": 1550
+    },
+    {
+     "d": "2026-12-25",
+     "p": 1450
     }
    ],
    "vb": true,
@@ -6910,7 +6833,7 @@
    "stunden": 683,
    "stundenArt": "genau",
    "stundenText": "lung erwünscht. . . 683 Betriebsstunden, gekauft En",
-   "alterMonate": 16,
+   "alterMonate": 17,
    "klasse": "combo-plus",
    "ams": 1,
    "laserW": null,
@@ -6978,11 +6901,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3571107026": {
    "id": "3571107026",
@@ -7076,12 +7000,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1180,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3572446969": {
    "id": "3572446969",
@@ -7124,11 +7049,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3572752803": {
    "id": "3572752803",
@@ -7171,17 +7097,20 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "gemeldetBei": 900
+   "gemeldetBei": 900,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3572754900": {
    "id": "3572754900",
    "titel": "Bambu Lab H2D Combo !! 3D Drucker",
    "href": "/s-anzeige/bambu-lab-h2d-combo-3d-drucker/3572754900-168-1868",
    "erstGesehen": "2026-11-16",
-   "zuletztGesehen": "2026-11-19",
+   "zuletztGesehen": "2026-12-25",
    "inseratDatum": "15.11.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -7264,11 +7193,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3572851387": {
    "id": "3572851387",
@@ -7311,11 +7241,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3573362683": {
    "id": "3573362683",
@@ -7358,12 +7289,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1299,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3573401837": {
    "id": "3573401837",
@@ -7406,9 +7338,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3573532694": {
    "id": "3573532694",
@@ -7455,11 +7390,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3573593354": {
    "id": "3573593354",
@@ -7506,11 +7442,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3573919798": {
    "id": "3573919798",
@@ -7553,12 +7490,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1000,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3574116060": {
    "id": "3574116060",
@@ -7601,11 +7539,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3574240585": {
    "id": "3574240585",
@@ -7652,11 +7591,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3574476430": {
    "id": "3574476430",
@@ -7699,11 +7639,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null,
+   "weg": true,
+   "wegSeit": "2026-11-19",
+   "wegNach": 2,
    "gemeldetBei": 550,
-   "fehlendSeit": "2026-11-19"
+   "fehlendSeit": "2026-11-19",
+   "standzeit": 2
   },
   "3574637232": {
    "id": "3574637232",
@@ -7746,11 +7687,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "fehlendSeit": "2026-12-25",
+   "standzeit": null,
+   "zeitUnklar": true
   },
   "3574702589": {
    "id": "3574702589",
@@ -7793,9 +7735,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3574834995": {
    "id": "3574834995",
@@ -7838,9 +7783,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3574914815": {
    "id": "3574914815",
@@ -7883,9 +7831,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3575760868": {
    "id": "3575760868",
@@ -7928,10 +7879,13 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
-   "gemeldetBei": 1200
+   "gemeldetBei": 1200,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3575765160": {
    "id": "3575765160",
@@ -7974,9 +7928,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3575965038": {
    "id": "3575965038",
@@ -8013,6 +7970,819 @@
     "garantie": true,
     "ovp": false,
     "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": true,
+   "wegSeit": "2026-12-25",
+   "wegNach": null,
+   "fehlendSeit": "2026-12-25",
+   "zeitUnklar": true,
+   "standzeit": null
+  },
+  "3576773062": {
+   "id": "3576773062",
+   "titel": "Bambulab H2D Laser Full 10w plus Schneidemodul",
+   "href": "/s-anzeige/bambulab-h2d-laser-full-10w-plus-schneidemodul/3576773062-168-8923",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "20.11.2026",
+   "preisErst": 2048,
+   "preisAktuell": 2048,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2048
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 850,
+   "stundenArt": "genau",
+   "stundenText": "auf h3c. . . Er ist 850h gelaufen. .",
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 0,
+   "laserW": 10,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "75031 Baden-Württemberg - Eppingen",
+   "plz": "75031",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3581179539": {
+   "id": "3581179539",
+   "titel": "Bambu Lab H2D + AMS 2 Pro & AMS HT + viel Zubehör",
+   "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-ams-ht-viel-zubehoer/3581179539-168-16432",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "24.11.2026",
+   "preisErst": 1790,
+   "preisAktuell": 1790,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1790
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": 780,
+   "stundenArt": "ca",
+   "stundenText": "nd hat aktuell rund 780 Druckstunden auf der Uhr",
+   "alterMonate": 13,
+   "klasse": "combo-plus",
+   "ams": 1,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "21035 Hamburg - Bergedorf",
+   "plz": "21035",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": true,
+    "druckplatten": true,
+    "filament": false,
+    "filter": false,
+    "zubehoer": true,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3585011879": {
+   "id": "3585011879",
+   "titel": "Bambu Lab H2D 3D-Drucker",
+   "href": "/s-anzeige/bambu-lab-h2d-3d-drucker/3585011879-168-2127",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "28.11.2026",
+   "preisErst": 1150,
+   "preisAktuell": 1150,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1150
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 1800,
+   "stundenArt": "genau",
+   "stundenText": "Betriebsstunden: 1800 Stunden",
+   "alterMonate": null,
+   "klasse": "basis",
+   "ams": 0,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "47441 Nordrhein-Westfalen - Moers",
+   "plz": "47441",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3585446854": {
+   "id": "3585446854",
+   "titel": "Bambu Lab H2D 3D-Drucker mit 2× AMS 2 Pro – Top Zustand",
+   "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-mit-2-ams-2-pro-top-zustand/3585446854-225-5266",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "29.11.2026",
+   "preisErst": 1450,
+   "preisAktuell": 1450,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1450
+    }
+   ],
+   "vb": false,
+   "zustand": "Sehr Gut",
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": null,
+   "klasse": "combo",
+   "ams": 1,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "54524 Rheinland-Pfalz - Klausen",
+   "plz": "54524",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3587259606": {
+   "id": "3587259606",
+   "titel": "BambuLab H2D 10W Laser Full Combo + AMS 2 Pro – Top-Zustand",
+   "href": "/s-anzeige/bambulab-h2d-10w-laser-full-combo-ams-2-pro-top-zustand/3587259606-168-4557",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "01.12.2026",
+   "preisErst": 2199,
+   "preisAktuell": 2199,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2199
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": 8,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 10,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "63128 Hessen - Dietzenbach",
+   "plz": "63128",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": true,
+    "garantie": true,
+    "ovp": true,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3589726125": {
+   "id": "3589726125",
+   "titel": "Bambu Lab H2D Laser Full Combo (10 W) + AMS 2 Pro",
+   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-10-w-ams-2-pro/3589726125-249-29914",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "03.12.2026",
+   "preisErst": 1650,
+   "preisAktuell": 1650,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1650
+    }
+   ],
+   "vb": false,
+   "zustand": "Sehr Gut",
+   "stunden": 1673,
+   "stundenArt": "genau",
+   "stundenText": "━ . ⠀ . • Sehr gut, 1.673 Betriebsstunden (Stand 03.1",
+   "alterMonate": 18,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 10,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "40468 Düsseldorf - Unterrath",
+   "plz": "40468",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": true,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": true,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3600527055": {
+   "id": "3600527055",
+   "titel": "Bambu Lab H2D H2D AMS Combo / Dual AMS 2 Pro Bundle",
+   "href": "/s-anzeige/bambu-lab-h2d-h2d-ams-combo-dual-ams-2-pro-bundle/3600527055-225-2721",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "16.12.2026",
+   "preisErst": 1850,
+   "preisAktuell": 1850,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1850
+    }
+   ],
+   "vb": true,
+   "zustand": "Gut",
+   "stunden": 1055,
+   "stundenArt": "genau",
+   "stundenText": "Druckstunden bisher 1055",
+   "alterMonate": null,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "28844 Niedersachsen - Weyhe",
+   "plz": "28844",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3600964414": {
+   "id": "3600964414",
+   "titel": "Bambulab H2D 3D Drucker mit Laser 40W & AMS 2 Pro",
+   "href": "/s-anzeige/bambulab-h2d-3d-drucker-mit-laser-40w-ams-2-pro/3600964414-228-4431",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "16.12.2026",
+   "preisErst": 2250,
+   "preisAktuell": 2250,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2250
+    }
+   ],
+   "vb": true,
+   "zustand": "Sehr Gut",
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 40,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "34369 Hessen - Hofgeismar",
+   "plz": "34369",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": true,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3601484700": {
+   "id": "3601484700",
+   "titel": "Bambulab H2D Laser Full Combo 3D-Drucker",
+   "href": "/s-anzeige/bambulab-h2d-laser-full-combo-3d-drucker/3601484700-168-404",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "17.12.2026",
+   "preisErst": 2050,
+   "preisAktuell": 2050,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2050
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 40,
+   "stundenArt": "genau",
+   "stundenText": "isher gerade einmal 40 Druckstunden absolviert.",
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 10,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "66538 Saarland - Neunkirchen",
+   "plz": "66538",
+   "gewerblich": true,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": true,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3603292534": {
+   "id": "3603292534",
+   "titel": "Bambu Lab H2D inkl. 2 AMS 2 Pro",
+   "href": "/s-anzeige/bambu-lab-h2d-inkl-2-ams-2-pro/3603292534-168-1436",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "19.12.2026",
+   "preisErst": 1650,
+   "preisAktuell": 1650,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1650
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 1300,
+   "stundenArt": "ca",
+   "stundenText": "wartet. . Er hat ca 1300 Betriebsstunden. . . Zum Li",
+   "alterMonate": 2,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "59872 Nordrhein-Westfalen - Meschede",
+   "plz": "59872",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3604637706": {
+   "id": "3604637706",
+   "titel": "Bambu Lap H2D- Komplettpaket mit umfangreichem Zubehör",
+   "href": "/s-anzeige/bambu-lap-h2d-komplettpaket-mit-umfangreichem-zubehoer/3604637706-168-21346",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "20.12.2026",
+   "preisErst": 1400,
+   "preisAktuell": 1400,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1400
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 1649,
+   "stundenArt": "genau",
+   "stundenText": "Betriebsstunden: 1.649 Stunden",
+   "alterMonate": null,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "54441 Rheinland-Pfalz - Wawern Saar",
+   "plz": "54441",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": true,
+    "druckplatten": true,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606516905": {
+   "id": "3606516905",
+   "titel": "Bambu Lab H2D + 40W Laser, Rotary, 2× AMS 2 Pro, AMS HT",
+   "href": "/s-anzeige/bambu-lab-h2d-40w-laser-rotary-2-ams-2-pro-ams-ht/3606516905-168-6572",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "23.12.2026",
+   "preisErst": 2350,
+   "preisAktuell": 2350,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2350
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 2652,
+   "stundenArt": "genau",
+   "stundenText": "Nutzungsdauer: 2.652 Stunden",
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 40,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "87663 Bayern - Lengenwang",
+   "plz": "87663",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": true,
+    "druckplatten": true,
+    "filament": false,
+    "filter": false,
+    "zubehoer": true,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606573128": {
+   "id": "3606573128",
+   "titel": "Bambu Lab H2D",
+   "href": "/s-anzeige/bambu-lab-h2d/3606573128-168-8362",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "23.12.2026",
+   "preisErst": 1400,
+   "preisAktuell": 1400,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1400
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": 653,
+   "stundenArt": "genau",
+   "stundenText": "Drucker hat aktuell 653 Betriebsstunden auf der Uhr",
+   "alterMonate": null,
+   "klasse": "basis",
+   "ams": 0,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "71570 Baden-Württemberg - Oppenweiler",
+   "plz": "71570",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606775950": {
+   "id": "3606775950",
+   "titel": "3D Drucker Bambu Lab H2D,fast neu,mit 2xAMS 2 Pro u. viel Zubehör",
+   "href": "/s-anzeige/3d-drucker-bambu-lab-h2d-fast-neu-mit-2xams-2-pro-u-viel-zubehoer/3606775950-168-4398",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "24.12.2026",
+   "preisErst": 2000,
+   "preisAktuell": 2000,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2000
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": 79,
+   "stundenArt": "genau",
+   "stundenText": "n Bildern zu sehen) 79 Betriebsstunden. . . Zum Li",
+   "alterMonate": null,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "34593 Hessen - Knüllwald",
+   "plz": "34593",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": true,
+    "druckplatten": true,
+    "filament": false,
+    "filter": false,
+    "zubehoer": true,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606927417": {
+   "id": "3606927417",
+   "titel": "Bambu Lab H2D Laser Full Combo 3D Drucker, AMS 2 Pro + AMS",
+   "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-3d-drucker-ams-2-pro-ams/3606927417-249-13734",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "24.12.2026",
+   "preisErst": 1999,
+   "preisAktuell": 1999,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1999
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 1,
+   "laserW": 40,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "24558 Schleswig-Holstein - Henstedt-Ulzburg 24.12.",
+   "plz": "24558",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606970393": {
+   "id": "3606970393",
+   "titel": "Bambu Lab H2D mit 2 AMS Pro",
+   "href": "/s-anzeige/bambu-lab-h2d-mit-2-ams-pro/3606970393-168-7315",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "24.12.2026",
+   "preisErst": 1400,
+   "preisAktuell": 1400,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1400
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": 1000,
+   "stundenArt": "ca",
+   "stundenText": "- Laufleistung: ca. 1000 Druckstunden . - Zustand",
+   "alterMonate": null,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "87700 Bayern - Memmingen",
+   "plz": "87700",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3606970996": {
+   "id": "3606970996",
+   "titel": "Bambu Lap H2D 10W Laser Combo & 2xAMS 2 Pro",
+   "href": "/s-anzeige/bambu-lap-h2d-10w-laser-combo-2xams-2-pro/3606970996-168-25795",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "24.12.2026",
+   "preisErst": 2100,
+   "preisAktuell": 2100,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 2100
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 0,
+   "stundenArt": "neu",
+   "stundenText": "unbenutzt/OVP",
+   "alterMonate": null,
+   "klasse": "laser",
+   "ams": 2,
+   "laserW": 10,
+   "mehrereDrucker": false,
+   "neuware": true,
+   "defekt": false,
+   "ort": "01689 Sachsen - Niederau",
+   "plz": "01689",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": true,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3607257727": {
+   "id": "3607257727",
+   "titel": "BambuLab H2D 3D Drucker",
+   "href": "/s-anzeige/bambulab-h2d-3d-drucker/3607257727-225-6409",
+   "erstGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-25",
+   "inseratDatum": "25.12.2026",
+   "preisErst": 1300,
+   "preisAktuell": 1300,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-25",
+     "p": 1300
+    }
+   ],
+   "vb": false,
+   "zustand": "Sehr Gut",
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": null,
+   "klasse": "combo-ht",
+   "ams": 0,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "84169 Bayern - Altfraunhofen",
+   "plz": "84169",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": true,
     "druckplatten": false,
     "filament": false,
     "filter": false,
@@ -8293,6 +9063,16 @@
    "verschwunden": 0,
    "preisAenderungen": 3,
    "verdacht": 1,
+   "wiederDa": 0
+  },
+  {
+   "datum": "2026-12-25",
+   "gefunden": 29,
+   "aktiv": 54,
+   "neu": 18,
+   "verschwunden": 122,
+   "preisAenderungen": 4,
+   "verdacht": 17,
    "wiederDa": 0
   }
  ]
