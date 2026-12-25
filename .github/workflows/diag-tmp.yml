@@ -1,0 +1,15 @@
+name: Diagnose Gebrauchtmarkt (temporaer)
+on:
+  push:
+    branches: [claude/diag-gebraucht]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: node gebraucht/diag-tmp.js
