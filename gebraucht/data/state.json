@@ -101,7 +101,7 @@
    "titel": "Bambu H2D Laser Full Combo AMS 2 Pro 10W NEU | Händler",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-und-lasermodul-10-w-neu-haendler/3504051701-168-8376",
    "erstGesehen": "2026-10-20",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "05.10.2026",
    "preisErst": 2649,
    "preisAktuell": 2649,
@@ -148,7 +148,7 @@
    "titel": "Bambu H2D Laser Full Combo AMS 2 Pro 40W NEU | Händler",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-mit-ams-2-pro-und-lasermodul-40-w-neu-haendler/3504052481-168-8376",
    "erstGesehen": "2026-10-20",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "05.10.2026",
    "preisErst": 3119,
    "preisAktuell": 3119,
@@ -335,8 +335,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -387,8 +387,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -487,11 +487,12 @@
     "zubehoer": true,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3549246990": {
    "id": "3549246990",
@@ -534,8 +535,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -582,8 +583,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1300,
    "fehlendSeit": "2026-12-25",
@@ -631,8 +632,8 @@
     "zubehoer": false,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -735,8 +736,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -783,11 +784,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3552618793": {
    "id": "3552618793",
@@ -834,8 +836,8 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -882,8 +884,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -930,8 +932,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "gemeldetBei": 1299,
    "fehlendSeit": "2026-12-25",
@@ -983,8 +985,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -1083,11 +1085,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3553875556": {
    "id": "3553875556",
@@ -1130,18 +1133,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "weg": true,
+   "wegSeit": "2026-12-26",
+   "wegNach": 60,
+   "fehlendSeit": "2026-12-26",
+   "standzeit": 60,
+   "zeitUnklar": false
   },
   "3554600657": {
    "id": "3554600657",
    "titel": "Bambu Lab H2D Combo inkl. AMS – Top Zustand – unter 140 Stunden.",
    "href": "/s-anzeige/bambu-lab-h2d-combo-inkl-ams-top-zustand-unter-140-stunden-/3554600657-168-558",
    "erstGesehen": "2026-10-28",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "28.10.2026",
    "preisErst": 1200,
    "preisAktuell": 1200,
@@ -1229,8 +1233,8 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
    "standzeit": null,
@@ -1241,7 +1245,7 @@
    "titel": "Bambu Lab H2D",
    "href": "/s-anzeige/bambu-lab-h2d/3556177782-225-17478",
    "erstGesehen": "2026-10-30",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "30.10.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -1380,11 +1384,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3558399190": {
    "id": "3558399190",
@@ -1427,11 +1432,12 @@
     "zubehoer": true,
     "versand": true
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3558481216": {
    "id": "3558481216",
@@ -1534,7 +1540,7 @@
    "titel": "Bambu Lab H2D – gepflegt & regelmäßig gewartet – Abholung",
    "href": "/s-anzeige/bambu-lab-h2d-gepflegt-regelmaessig-gewartet-abholung/3560119412-225-23266",
    "erstGesehen": "2026-11-03",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "02.11.2026",
    "preisErst": 1150,
    "preisAktuell": 1000,
@@ -1672,11 +1678,12 @@
     "zubehoer": true,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
+   "weg": true,
+   "wegSeit": "2026-12-25",
    "wegNach": null,
    "fehlendSeit": "2026-12-25",
-   "zeitUnklar": true
+   "zeitUnklar": true,
+   "standzeit": null
   },
   "3560827519": {
    "id": "3560827519",
@@ -1932,7 +1939,7 @@
    "titel": "Bambulab H2D + 1 oder 2 AMS2 Pro 3D Drucker 950h",
    "href": "/s-anzeige/bambulab-h2d-1-oder-2-ams2-pro-3d-drucker-950h/3560916603-225-3353",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "03.11.2026",
    "preisErst": 1250,
    "preisAktuell": 1250,
@@ -2025,7 +2032,7 @@
    "titel": "Bambu Lab H2D 3D-Drucker Set mit 2x AMS",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-set-mit-2x-ams/3560941476-168-2197",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "03.11.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -2120,7 +2127,7 @@
    "titel": "Bambulab H2D combo",
    "href": "/s-anzeige/bambulab-h2d-combo/3560966687-168-1642",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "03.11.2026",
    "preisErst": 1700,
    "preisAktuell": 1700,
@@ -2368,7 +2375,7 @@
    "titel": "Bambu Lab H2D Laser Combo 40W mit AMS 2 Pro, AMS HT",
    "href": "/s-anzeige/bambu-lab-h2d-laser-combo-40w-mit-ams-2-pro-ams-ht/3561155367-168-4625",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "04.11.2026",
    "preisErst": 2750,
    "preisAktuell": 2750,
@@ -2415,7 +2422,7 @@
    "titel": "Bambulab H2D 3D Drucker plus 2 AMS und Zubehör",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker-plus-2-ams-und-zubehoer/3561200137-168-4801",
    "erstGesehen": "2026-11-04",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "04.11.2026",
    "preisErst": 1800,
    "preisAktuell": 1800,
@@ -3236,7 +3243,7 @@
    "titel": "Bambulab H2D mit 2 AMS",
    "href": "/s-anzeige/bambulab-h2d-mit-2-ams/3562126991-225-4867",
    "erstGesehen": "2026-11-05",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "05.11.2026",
    "preisErst": 1700,
    "preisAktuell": 1700,
@@ -4661,7 +4668,7 @@
    "titel": "3D Drucker Bambulap H2D",
    "href": "/s-anzeige/3d-drucker-bambulap-h2d/3564532197-168-6272",
    "erstGesehen": "2026-11-08",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "07.11.2026",
    "preisErst": 2200,
    "preisAktuell": 2200,
@@ -5113,7 +5120,7 @@
    "titel": "Bambulab H2D 3D Drucker + AMS 2 Pro + AMS HT + Panda Station",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker-ams-2-pro-ams-ht-panda-station/3566306286-168-7677",
    "erstGesehen": "2026-11-09",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "09.11.2026",
    "preisErst": 1444,
    "preisAktuell": 1444,
@@ -5408,7 +5415,7 @@
    "titel": "Bambu Lab H2D + AMS 2 Pro, ca. 600 Std, top Zustand, mit OVP",
    "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-ca-600-std-top-zustand-mit-ovp/3566959926-168-22196",
    "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "09.11.2026",
    "preisErst": 1385,
    "preisAktuell": 1300,
@@ -5459,7 +5466,7 @@
    "titel": "Bambu Lab H2D + 2× AMS HT + Cutting Kit + TPU Feeder",
    "href": "/s-anzeige/bambu-lab-h2d-2-ams-ht-cutting-kit-tpu-feeder/3567005617-168-2813",
    "erstGesehen": "2026-11-10",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "09.11.2026",
    "preisErst": 1590,
    "preisAktuell": 1550,
@@ -5891,11 +5898,12 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null,
-   "fehlendSeit": null,
-   "standzeit": null
+   "weg": true,
+   "wegSeit": "2026-12-26",
+   "wegNach": 45,
+   "fehlendSeit": "2026-12-26",
+   "standzeit": 46,
+   "zeitUnklar": false
   },
   "3568056542": {
    "id": "3568056542",
@@ -6814,7 +6822,7 @@
    "titel": "Bambu Lab H2D 3D-Drucker inkl. AMS und AMS HT",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-inkl-ams-und-ams-ht/3570655102-168-7694",
    "erstGesehen": "2026-11-14",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "14.11.2026",
    "preisErst": 1550,
    "preisAktuell": 1450,
@@ -7110,7 +7118,7 @@
    "titel": "Bambu Lab H2D Combo !! 3D Drucker",
    "href": "/s-anzeige/bambu-lab-h2d-combo-3d-drucker/3572754900-168-1868",
    "erstGesehen": "2026-11-16",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "15.11.2026",
    "preisErst": 1550,
    "preisAktuell": 1550,
@@ -7988,7 +7996,7 @@
    "titel": "Bambulab H2D Laser Full 10w plus Schneidemodul",
    "href": "/s-anzeige/bambulab-h2d-laser-full-10w-plus-schneidemodul/3576773062-168-8923",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "20.11.2026",
    "preisErst": 2048,
    "preisAktuell": 2048,
@@ -8026,14 +8034,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3581179539": {
    "id": "3581179539",
    "titel": "Bambu Lab H2D + AMS 2 Pro & AMS HT + viel Zubehör",
    "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-ams-ht-viel-zubehoer/3581179539-168-16432",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "24.11.2026",
    "preisErst": 1790,
    "preisAktuell": 1790,
@@ -8071,6 +8081,53 @@
    },
    "weg": false,
    "wegSeit": null,
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
+  },
+  "3581507992": {
+   "id": "3581507992",
+   "titel": "Bambu Lab H2D mit AMS2",
+   "href": "/s-anzeige/bambu-lab-h2d-mit-ams2/3581507992-168-20668",
+   "erstGesehen": "2026-12-26",
+   "zuletztGesehen": "2026-12-26",
+   "inseratDatum": "24.11.2026",
+   "preisErst": 1500,
+   "preisAktuell": 1500,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-26",
+     "p": 1500
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": 332,
+   "stundenArt": "genau",
+   "stundenText": "getestet werden. . 332 h gesamtdruck",
+   "alterMonate": null,
+   "klasse": "combo",
+   "ams": 1,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "50968 Köln - Marienburg",
+   "plz": "50968",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": false,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": true
+   },
+   "weg": false,
+   "wegSeit": null,
    "wegNach": null
   },
   "3585011879": {
@@ -8078,7 +8135,7 @@
    "titel": "Bambu Lab H2D 3D-Drucker",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker/3585011879-168-2127",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "28.11.2026",
    "preisErst": 1150,
    "preisAktuell": 1150,
@@ -8116,14 +8173,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3585446854": {
    "id": "3585446854",
    "titel": "Bambu Lab H2D 3D-Drucker mit 2× AMS 2 Pro – Top Zustand",
    "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-mit-2-ams-2-pro-top-zustand/3585446854-225-5266",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "29.11.2026",
    "preisErst": 1450,
    "preisAktuell": 1450,
@@ -8161,14 +8220,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3587259606": {
    "id": "3587259606",
    "titel": "BambuLab H2D 10W Laser Full Combo + AMS 2 Pro – Top-Zustand",
    "href": "/s-anzeige/bambulab-h2d-10w-laser-full-combo-ams-2-pro-top-zustand/3587259606-168-4557",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "01.12.2026",
    "preisErst": 2199,
    "preisAktuell": 2199,
@@ -8206,14 +8267,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3589726125": {
    "id": "3589726125",
    "titel": "Bambu Lab H2D Laser Full Combo (10 W) + AMS 2 Pro",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-10-w-ams-2-pro/3589726125-249-29914",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "03.12.2026",
    "preisErst": 1650,
    "preisAktuell": 1650,
@@ -8251,14 +8314,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3600527055": {
    "id": "3600527055",
    "titel": "Bambu Lab H2D H2D AMS Combo / Dual AMS 2 Pro Bundle",
    "href": "/s-anzeige/bambu-lab-h2d-h2d-ams-combo-dual-ams-2-pro-bundle/3600527055-225-2721",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "16.12.2026",
    "preisErst": 1850,
    "preisAktuell": 1850,
@@ -8296,14 +8361,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3600964414": {
    "id": "3600964414",
    "titel": "Bambulab H2D 3D Drucker mit Laser 40W & AMS 2 Pro",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker-mit-laser-40w-ams-2-pro/3600964414-228-4431",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "16.12.2026",
    "preisErst": 2250,
    "preisAktuell": 2250,
@@ -8341,14 +8408,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3601484700": {
    "id": "3601484700",
    "titel": "Bambulab H2D Laser Full Combo 3D-Drucker",
    "href": "/s-anzeige/bambulab-h2d-laser-full-combo-3d-drucker/3601484700-168-404",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "17.12.2026",
    "preisErst": 2050,
    "preisAktuell": 2050,
@@ -8386,14 +8455,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3603292534": {
    "id": "3603292534",
    "titel": "Bambu Lab H2D inkl. 2 AMS 2 Pro",
    "href": "/s-anzeige/bambu-lab-h2d-inkl-2-ams-2-pro/3603292534-168-1436",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "19.12.2026",
    "preisErst": 1650,
    "preisAktuell": 1650,
@@ -8431,14 +8502,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3604637706": {
    "id": "3604637706",
    "titel": "Bambu Lap H2D- Komplettpaket mit umfangreichem Zubehör",
    "href": "/s-anzeige/bambu-lap-h2d-komplettpaket-mit-umfangreichem-zubehoer/3604637706-168-21346",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "20.12.2026",
    "preisErst": 1400,
    "preisAktuell": 1400,
@@ -8476,14 +8549,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3606516905": {
    "id": "3606516905",
    "titel": "Bambu Lab H2D + 40W Laser, Rotary, 2× AMS 2 Pro, AMS HT",
    "href": "/s-anzeige/bambu-lab-h2d-40w-laser-rotary-2-ams-2-pro-ams-ht/3606516905-168-6572",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "23.12.2026",
    "preisErst": 2350,
    "preisAktuell": 2350,
@@ -8521,14 +8596,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3606573128": {
    "id": "3606573128",
    "titel": "Bambu Lab H2D",
    "href": "/s-anzeige/bambu-lab-h2d/3606573128-168-8362",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "23.12.2026",
    "preisErst": 1400,
    "preisAktuell": 1400,
@@ -8566,14 +8643,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3606775950": {
    "id": "3606775950",
    "titel": "3D Drucker Bambu Lab H2D,fast neu,mit 2xAMS 2 Pro u. viel Zubehör",
    "href": "/s-anzeige/3d-drucker-bambu-lab-h2d-fast-neu-mit-2xams-2-pro-u-viel-zubehoer/3606775950-168-4398",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "24.12.2026",
    "preisErst": 2000,
    "preisAktuell": 2000,
@@ -8611,14 +8690,16 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3606927417": {
    "id": "3606927417",
    "titel": "Bambu Lab H2D Laser Full Combo 3D Drucker, AMS 2 Pro + AMS",
    "href": "/s-anzeige/bambu-lab-h2d-laser-full-combo-3d-drucker-ams-2-pro-ams/3606927417-249-13734",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "24.12.2026",
    "preisErst": 1999,
    "preisAktuell": 1999,
@@ -8656,7 +8737,9 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3606970393": {
    "id": "3606970393",
@@ -8699,16 +8782,19 @@
     "zubehoer": false,
     "versand": false
    },
-   "weg": false,
-   "wegSeit": null,
-   "wegNach": null
+   "weg": true,
+   "wegSeit": "2026-12-26",
+   "wegNach": 1,
+   "fehlendSeit": "2026-12-26",
+   "zeitUnklar": false,
+   "standzeit": 2
   },
   "3606970996": {
    "id": "3606970996",
    "titel": "Bambu Lap H2D 10W Laser Combo & 2xAMS 2 Pro",
    "href": "/s-anzeige/bambu-lap-h2d-10w-laser-combo-2xams-2-pro/3606970996-168-25795",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "24.12.2026",
    "preisErst": 2100,
    "preisAktuell": 2100,
@@ -8746,31 +8832,37 @@
    },
    "weg": false,
    "wegSeit": null,
-   "wegNach": null
+   "wegNach": null,
+   "fehlendSeit": null,
+   "standzeit": null
   },
   "3607257727": {
    "id": "3607257727",
-   "titel": "BambuLab H2D 3D Drucker",
+   "titel": "Bambu Lab H2D, 2x AMS 2 Pro + AMS HT, nur 540 Druckstunden",
    "href": "/s-anzeige/bambulab-h2d-3d-drucker/3607257727-225-6409",
    "erstGesehen": "2026-12-25",
-   "zuletztGesehen": "2026-12-25",
+   "zuletztGesehen": "2026-12-26",
    "inseratDatum": "25.12.2026",
    "preisErst": 1300,
-   "preisAktuell": 1300,
+   "preisAktuell": 1600,
    "preisVerlauf": [
     {
      "d": "2026-12-25",
      "p": 1300
+    },
+    {
+     "d": "2026-12-26",
+     "p": 1600
     }
    ],
    "vb": false,
    "zustand": "Sehr Gut",
-   "stunden": null,
-   "stundenArt": null,
-   "stundenText": null,
+   "stunden": 540,
+   "stundenArt": "genau",
+   "stundenText": "2 Pro + AMS HT, nur 540 Druckstunden . Perfekt G",
    "alterMonate": null,
-   "klasse": "combo-ht",
-   "ams": 0,
+   "klasse": "combo-plus",
+   "ams": 2,
    "laserW": null,
    "mehrereDrucker": false,
    "neuware": false,
@@ -8779,10 +8871,145 @@
    "plz": "84169",
    "gewerblich": false,
    "beigaben": {
-    "rechnung": false,
+    "rechnung": true,
     "garantie": false,
-    "ovp": false,
+    "ovp": true,
     "ersatzDuese": true,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3607494651": {
+   "id": "3607494651",
+   "titel": "Bambu Lab H2D + AMS 2 Pro Zubehör Optional",
+   "href": "/s-anzeige/bambu-lab-h2d-ams-2-pro-zubehoer-optional/3607494651-242-21796",
+   "erstGesehen": "2026-12-26",
+   "zuletztGesehen": "2026-12-26",
+   "inseratDatum": "25.12.2026",
+   "preisErst": 1249,
+   "preisAktuell": 1249,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-26",
+     "p": 1249
+    }
+   ],
+   "vb": true,
+   "zustand": null,
+   "stunden": 1447,
+   "stundenArt": "ca",
+   "stundenText": "Druckstunden: ca. 1.447 Stunden",
+   "alterMonate": null,
+   "klasse": "combo",
+   "ams": 1,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "25853 Nordfriesland - Bohmstedt",
+   "plz": "25853",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": true,
+    "ersatzDuese": false,
+    "druckplatten": true,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": true
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3607658243": {
+   "id": "3607658243",
+   "titel": "Bambu Lab H2D + AMS – gepflegt, voll funktionsfähig",
+   "href": "/s-anzeige/bambu-lab-h2d-ams-gepflegt-voll-funktionsfaehig/3607658243-225-26514",
+   "erstGesehen": "2026-12-26",
+   "zuletztGesehen": "2026-12-26",
+   "inseratDatum": "26.12.2026",
+   "preisErst": 1300,
+   "preisAktuell": 1300,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-26",
+     "p": 1300
+    }
+   ],
+   "vb": true,
+   "zustand": "Sehr Gut",
+   "stunden": 0,
+   "stundenArt": "neu",
+   "stundenText": "unbenutzt/OVP",
+   "alterMonate": null,
+   "klasse": "combo",
+   "ams": 1,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": true,
+   "defekt": false,
+   "ort": "45279 Steele / Kray - Essen Freisenbruch 26.12.202",
+   "plz": "45279",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": false,
+    "ersatzDuese": false,
+    "druckplatten": false,
+    "filament": false,
+    "filter": false,
+    "zubehoer": false,
+    "versand": false
+   },
+   "weg": false,
+   "wegSeit": null,
+   "wegNach": null
+  },
+  "3607785837": {
+   "id": "3607785837",
+   "titel": "Bambu Lab H2D, 3D Drucker mit 2 AMS Pro",
+   "href": "/s-anzeige/bambu-lab-h2d-3d-drucker-mit-2-ams-pro/3607785837-168-1028",
+   "erstGesehen": "2026-12-26",
+   "zuletztGesehen": "2026-12-26",
+   "inseratDatum": "26.12.2026",
+   "preisErst": 1550,
+   "preisAktuell": 1550,
+   "preisVerlauf": [
+    {
+     "d": "2026-12-26",
+     "p": 1550
+    }
+   ],
+   "vb": false,
+   "zustand": null,
+   "stunden": null,
+   "stundenArt": null,
+   "stundenText": null,
+   "alterMonate": null,
+   "klasse": "combo-plus",
+   "ams": 2,
+   "laserW": null,
+   "mehrereDrucker": false,
+   "neuware": false,
+   "defekt": false,
+   "ort": "57072 Nordrhein-Westfalen - Siegen",
+   "plz": "57072",
+   "gewerblich": false,
+   "beigaben": {
+    "rechnung": false,
+    "garantie": true,
+    "ovp": true,
+    "ersatzDuese": false,
     "druckplatten": false,
     "filament": false,
     "filter": false,
@@ -9073,6 +9300,16 @@
    "verschwunden": 122,
    "preisAenderungen": 4,
    "verdacht": 17,
+   "wiederDa": 0
+  },
+  {
+   "datum": "2026-12-26",
+   "gefunden": 30,
+   "aktiv": 38,
+   "neu": 4,
+   "verschwunden": 20,
+   "preisAenderungen": 0,
+   "verdacht": 0,
    "wiederDa": 0
   }
  ]
