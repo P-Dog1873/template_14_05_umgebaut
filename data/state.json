@@ -2,7 +2,7 @@
  "version": 1,
  "shops": {
   "bambulab": {
-   "laeufe": 185,
+   "laeufe": 186,
    "ausfaelle": 0,
    "produkte": {
     "581025672340709385|USD": {
@@ -10,13 +10,6 @@
      "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709385",
      "waehrung": "USD",
      "verlauf": [
-      {
-       "datum": "2026-09-26",
-       "jetzt": 174900,
-       "vorher": 199900,
-       "rabatt": 13,
-       "verfuegbar": "ja"
-      },
       {
        "datum": "2026-09-26",
        "jetzt": 174900,
@@ -1269,6 +1262,13 @@
        "vorher": 174900,
        "rabatt": 6,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-26",
+       "jetzt": 164900,
+       "vorher": 174900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 159900,
@@ -1365,13 +1365,6 @@
      "url": "https://us.store.bambulab.com/products/h2d?id=581025672340709400",
      "waehrung": "USD",
      "verlauf": [
-      {
-       "datum": "2026-09-26",
-       "jetzt": 154900,
-       "vorher": 174900,
-       "rabatt": 11,
-       "verfuegbar": "ja"
-      },
       {
        "datum": "2026-09-26",
        "jetzt": 154900,
@@ -2613,6 +2606,13 @@
       },
       {
        "datum": "2026-12-25",
+       "jetzt": 144900,
+       "vorher": 154900,
+       "rabatt": 6,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-26",
        "jetzt": 144900,
        "vorher": 154900,
        "rabatt": 6,
@@ -3191,6 +3191,13 @@
       },
       {
        "datum": "2026-12-25",
+       "jetzt": 146900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-26",
        "jetzt": 146900,
        "vorher": null,
        "rabatt": null,
@@ -4111,6 +4118,13 @@
        "vorher": 199900,
        "rabatt": 5,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-26",
+       "jetzt": 190500,
+       "vorher": 199900,
+       "rabatt": 5,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 184900,
@@ -4217,7 +4231,7 @@
    }
   },
   "reichelt": {
-   "laeufe": 181,
+   "laeufe": 182,
    "ausfaelle": 0,
    "produkte": {
     "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245#3ddruckerbambulabh2d|EUR": {
@@ -4225,13 +4239,6 @@
      "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d-401245",
      "waehrung": "EUR",
      "verlauf": [
-      {
-       "datum": "2026-09-26",
-       "jetzt": 154900,
-       "vorher": null,
-       "rabatt": null,
-       "verfuegbar": "ja"
-      },
       {
        "datum": "2026-09-26",
        "jetzt": 154900,
@@ -5484,6 +5491,13 @@
        "vorher": null,
        "rabatt": null,
        "verfuegbar": "ja"
+      },
+      {
+       "datum": "2026-12-26",
+       "jetzt": 149900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "ja"
       }
      ],
      "bestpreis": 139900,
@@ -5539,13 +5553,6 @@
      "url": "https://www.reichelt.de/de/de/shop/produkt/3d_drucker_bambu_lab_h2d_ams_combo-401246",
      "waehrung": "EUR",
      "verlauf": [
-      {
-       "datum": "2026-09-26",
-       "jetzt": 174900,
-       "vorher": null,
-       "rabatt": null,
-       "verfuegbar": "ja"
-      },
       {
        "datum": "2026-09-26",
        "jetzt": 174900,
@@ -6787,6 +6794,13 @@
       },
       {
        "datum": "2026-12-25",
+       "jetzt": 169900,
+       "vorher": null,
+       "rabatt": null,
+       "verfuegbar": "vorbestellung"
+      },
+      {
+       "datum": "2026-12-26",
        "jetzt": 169900,
        "vorher": null,
        "rabatt": null,
@@ -6893,7 +6907,7 @@
    "kampagnen": {}
   }
  },
- "letzterLauf": "2026-12-26T11:53:20.792Z",
+ "letzterLauf": "2026-12-26T21:02:51.265Z",
  "tiefstpreise": {
   "combo|USD": {
    "klasse": "combo",
