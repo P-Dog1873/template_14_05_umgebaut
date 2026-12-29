@@ -12,13 +12,28 @@ function text(m) {
   return z.join('\n');
 }
 
+// Ein kurzer Netzaussetzer darf keine Meldung kosten: bei Verbindungsfehler,
+// 429 und 5xx bis zu drei weitere Versuche. Andere Antworten gelten sofort.
+const PAUSEN = [2000, 5000, 15000];
+async function sende(url, opt) {
+  for (let i = 0; ; i++) {
+    let r = null, fehler = null;
+    try { r = await fetch(url, Object.assign({ signal: AbortSignal.timeout(20000) }, opt)); }
+    catch (e) { fehler = e; }
+    if (r && r.status !== 429 && r.status < 500) return r;
+    if (i >= PAUSEN.length) { if (fehler) throw fehler; return r; }
+    console.log('  Versand gestoert (' + (fehler ? fehler.message : 'HTTP ' + r.status) + '), neuer Versuch in ' + PAUSEN[i] / 1000 + 's');
+    await new Promise(w => setTimeout(w, PAUSEN[i]));
+  }
+}
+
 async function ntfy(m) {
   const topic = process.env.NTFY_TOPIC;
   if (!topic) return;
   const kopf = { 'Title': m.titel, 'Priority': 'high', 'Tags': 'printer,money_with_wings', 'Click': m.url };
   if (process.env.NTFY_TOKEN) kopf['Authorization'] = 'Bearer ' + process.env.NTFY_TOKEN;
   try {
-    const r = await fetch('https://ntfy.sh/' + topic, { method: 'POST', headers: kopf, body: text(m) });
+    const r = await sende('https://ntfy.sh/' + topic, { method: 'POST', headers: kopf, body: text(m) });
     console.log('  ntfy: ' + r.status);
   } catch (e) { console.log('  ntfy fehlgeschlagen: ' + e.message); }
 }
@@ -27,7 +42,7 @@ async function telegram(m) {
   const tok = process.env.TELEGRAM_TOKEN, chat = process.env.TELEGRAM_CHAT_ID;
   if (!tok || !chat) return;
   try {
-    const r = await fetch('https://api.telegram.org/bot' + tok + '/sendMessage', {
+    const r = await sende('https://api.telegram.org/bot' + tok + '/sendMessage', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: chat, text: m.titel + '\n\n' + text(m), disable_web_page_preview: true })

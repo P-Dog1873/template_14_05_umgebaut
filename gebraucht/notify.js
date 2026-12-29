@@ -62,6 +62,21 @@ Z.push(berichtUrl || berichtPfad);
 const body = Z.join('\n').slice(0, 3800);
 console.log('--- Nachricht ---\n' + body + '\n-----------------');
 
+// Ein kurzer Netzaussetzer darf keine Meldung kosten: bei Verbindungsfehler,
+// 429 und 5xx bis zu drei weitere Versuche. Andere Antworten gelten sofort.
+const PAUSEN = [2000, 5000, 15000];
+async function sende(url, opt) {
+  for (let i = 0; ; i++) {
+    let r = null, fehler = null;
+    try { r = await fetch(url, Object.assign({ signal: AbortSignal.timeout(20000) }, opt)); }
+    catch (e) { fehler = e; }
+    if (r && r.status !== 429 && r.status < 500) return r;
+    if (i >= PAUSEN.length) { if (fehler) throw fehler; return r; }
+    console.log('  Versand gestoert (' + (fehler ? fehler.message : 'HTTP ' + r.status) + '), neuer Versuch in ' + PAUSEN[i] / 1000 + 's');
+    await new Promise(w => setTimeout(w, PAUSEN[i]));
+  }
+}
+
 async function sendeNtfy() {
   const headers = {
     'Title': 'H2D Gebrauchtmarkt ' + T,
@@ -71,7 +86,7 @@ async function sendeNtfy() {
   };
   if (berichtUrl) headers['Click'] = berichtUrl;
   if (NTFY_TOKEN) headers['Authorization'] = 'Bearer ' + NTFY_TOKEN;
-  const r = await fetch('https://ntfy.sh/' + TOPIC, { method: 'POST', headers: headers, body: body });
+  const r = await sende('https://ntfy.sh/' + TOPIC, { method: 'POST', headers: headers, body: body });
   const t = await r.text();
   if (!r.ok) throw new Error('ntfy HTTP ' + r.status + ': ' + t.slice(0, 200));
   console.log('ntfy: zugestellt.');
@@ -84,7 +99,7 @@ async function tg(methode, payload, istForm) {
   const opt = istForm
     ? { method: 'POST', body: payload }
     : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) };
-  const r = await fetch(url, opt);
+  const r = await sende(url, opt);
   const j = await r.json().catch(() => ({}));
   if (!r.ok || !j.ok) throw new Error('Telegram ' + methode + ' HTTP ' + r.status + ': ' + JSON.stringify(j).slice(0, 250));
   return j;

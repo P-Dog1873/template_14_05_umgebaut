@@ -31,6 +31,7 @@ jobs:
           node-version: '22'
 
       - name: Kleinanzeigen abfragen
+        id: scan
         run: node gebraucht/scan.js
 
       - name: Kalkulation
@@ -84,9 +85,15 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCAN: ${{ steps.scan.outcome }}
           LAUF: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          TEXT="H2D-Gebrauchtmarkt fehlgeschlagen. Moeglicherweise blockiert Kleinanzeigen die GitHub-Runner oder die Seitenstruktur hat sich geaendert. Lauf: $LAUF"
+          if [ "$SCAN" = "failure" ]; then
+            GRUND="Moeglicherweise blockiert Kleinanzeigen die GitHub-Runner oder die Seitenstruktur hat sich geaendert."
+          else
+            GRUND="Kleinanzeigen wurde normal gelesen, gescheitert ist ein spaeterer Schritt (Bericht, Speichern oder Versand)."
+          fi
+          TEXT="H2D-Gebrauchtmarkt fehlgeschlagen. $GRUND Lauf: $LAUF"
           if [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
             curl -sS -X POST "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage" \
               --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
