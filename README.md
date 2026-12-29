@@ -5,7 +5,7 @@ den Haendlern. Kein Sortiments-Ticker: der Watcher verfolgt **das Geraet selbst
 und das Geraet mit AMS 2 Pro** und meldet sich, wenn sich Preis, Rabatt oder
 Lieferbarkeit aendern.
 
-Laeuft in GitHub Actions, zweimal taeglich. Der PC bleibt aus.
+Laeuft in GitHub Actions, einmal taeglich. Der PC bleibt aus.
 
 Gleiche Bauart wie der Motorrad-Sale-Watcher: Node ohne Abhaengigkeiten,
 Zustand im Repo, Push per ntfy und Telegram. Nur die Signale sind andere —

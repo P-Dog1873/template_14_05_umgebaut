@@ -2,11 +2,10 @@ name: H2D-Preisscan
 
 on:
   schedule:
-    # zweimal taeglich, 05:35 und 17:35 UTC. Preissenkungen schaltet der
-    # Bambu-Shop meist zum Tagesbeginn; der Abendlauf faengt kurze
-    # Flash-Aktionen, die bis zum naechsten Morgen schon vorbei waeren.
+    # einmal taeglich, 05:35 UTC. Preissenkungen schaltet der Bambu-Shop
+    # meist zum Tagesbeginn. Flash-Aktionen, die nur ein paar Stunden
+    # laufen, koennen so durchrutschen.
     - cron: '35 5 * * *'
-    - cron: '35 17 * * *'
   workflow_dispatch:
     inputs:
       testpush:
