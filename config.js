@@ -104,7 +104,7 @@ module.exports = {
   // Welche Shops laufen. Zum Abschalten auf false setzen.
   // Weitere Shops stehen in shops.js; welche davon ein Runner ueberhaupt
   // lesen kann, zeigt "node diag.js".
-  aktiv: { bambulab: true, reichelt: true },
+  aktiv: { bambulab: true, reichelt: true, dreidmensionals: true },
 
   // --- Signal 1: Preis ---------------------------------------------------
   // Gemessen wird gegen den Median der letzten Laeufe, nicht gegen gestern:

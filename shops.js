@@ -341,6 +341,15 @@ const SHOPS = {
     // Die Trefferliste traegt Preis, Verfuegbarkeit und Adresse als
     // Microdata schon mit - Detailseiten sind nicht noetig.
     maxDetailseiten: 0
+  },
+  dreidmensionals: {
+    // Koelner Fachhaendler. Beide Ausbaustufen stehen als Varianten im
+    // JSON-LD einer einzigen Produktseite. Keine Suche: die sperrt der Shop
+    // in seiner robots.txt, und sie wird nicht gebraucht.
+    name: '3Dmensionals',
+    basis: 'https://www.3dmensionals.de',
+    typ: haendler,
+    produktUrls: ['https://www.3dmensionals.de/bambu-lab-h2d-3d-drucker-6055']
   }
 };
 

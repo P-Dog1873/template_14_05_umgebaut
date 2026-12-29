@@ -226,7 +226,8 @@ Workflow **Shop-Diagnose** (`diag.js`).
 | Shop | Zugriff | Ergebnis | Status |
 |---|---|---|---|
 | Bambu Lab Store | JSON-LD (`ProductGroup`) je Produktseite, Adressen aus der Produkt-Sitemap | 7 Varianten mit Preis, Streichpreis und Lagerstand, davon 3 beobachtet | laeuft, **US-Preise** |
-| reichelt | `itemprop`-Microdata in der Trefferliste | 5 Varianten in EUR mit Lagerstand, davon 2 beobachtet | laeuft |
+| reichelt | `itemprop`-Microdata in der Trefferliste | 5 Varianten in EUR mit Lagerstand, davon 2 beobachtet | seit 28.12.2026 `HTTP 503` ("Security Check"), wird weiter versucht |
+| 3Dmensionals | JSON-LD (`ProductGroup`) auf der Produktseite | 2 Varianten in EUR mit Lagerstand, beide beobachtet | laeuft seit 29.12.2026 |
 
 Der Herstellershop ist eine Next.js-Anwendung: im Markup steht fast nichts
 Sichtbares (1,7 MB HTML, 26 000 Zeichen Text), aber jede Produktseite traegt
@@ -306,7 +307,7 @@ notebooksbilliger   HTTP 200, 2 637 B, 32 Zeichen - Blockseite
 
 **Preise erst per JavaScript.** Die Seite kommt an, die Zahlen stehen aber
 nicht drin. Ohne Headless-Browser nicht lesbar — und der waere in einem
-zweimal taeglichen Lauf ein Klotz am Bein.
+taeglichen Lauf ein Klotz am Bein.
 
 ```
 Idealo              HTTP 200,  2 606 B,    32 Zeichen - JavaScript-Wall
@@ -330,7 +331,10 @@ voelkner            nennt den H2D, kein Produkt
 jacob, eckstein     fuehren das Geraet nicht
 ```
 
-Nicht erreichbar oder Adresse unbekannt: 3dmensionals, kiwi-electronics,
+**Preis im Markup veraltet.** Welectron fuehrt das Geraet, aber die
+`itemprop`-Daten nannten am 29.12.2026 noch 1.549 EUR, die Seite 1.499 EUR.
+
+Nicht erreichbar oder Adresse unbekannt: kiwi-electronics,
 123-3d.de, filamentworld, 3ddruckboutique, technikstore24 (DNS-Fehler oder
 404 auf allen probierten Suchadressen).
 

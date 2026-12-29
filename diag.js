@@ -21,7 +21,8 @@ const ZIELE = [
     ['Produktseite H2D',      'https://eu.store.bambulab.com/products/h2d']],
 
   ['aktiv: Haendler',
-    ['reichelt Suche',        'https://www.reichelt.de/de/de/shop/suche/bambu%20lab%20h2d']],
+    ['reichelt Suche',        'https://www.reichelt.de/de/de/shop/suche/bambu%20lab%20h2d'],
+    ['3Dmensionals',          'https://www.3dmensionals.de/bambu-lab-h2d-3d-drucker-6055']],
 
   ['verworfen: sperrt Cloud-IPs',
     ['Geizhals',              'https://geizhals.de/?fs=bambu+lab+h2d&hloc=de&in='],
@@ -42,6 +43,11 @@ const ZIELE = [
     ['Coolblue',              'https://www.coolblue.de/suchen?query=bambu+lab+h2d'],
     ['123-3d.nl',             'https://www.123-3d.nl/search?q=bambu+lab+h2d'],
     ['billiger.de',           'https://www.billiger.de/search?searchString=bambu+lab+h2d']],
+
+  // Die itemprop-Daten nannten am 29.12.2026 noch 1.549, die Seite selbst
+  // 1.499: ein veralteter Preis im Markup ist schlimmer als keiner.
+  ['verworfen: Preis im Markup veraltet',
+    ['Welectron',             'https://www.welectron.com/Bambu-Lab-H2D-3D-Drucker_1']],
 
   ['verworfen: nur Zubehoer, kein Geraet',
     ['3DJake',                'https://www.3djake.de/search?search=bambu+lab+h2d'],
