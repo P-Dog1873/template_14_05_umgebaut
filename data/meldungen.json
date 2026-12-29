@@ -1,18 +1,6 @@
 {
  "datum": "2026-12-29",
- "meldungen": [
-  {
-   "typ": "ausfall",
-   "shop": "reichelt",
-   "url": "https://www.reichelt.de/de/de/shop/suche/bambu%20lab%20h2d",
-   "titel": "reichelt: liefert seit 3 Laeufen keine Preise",
-   "gruende": [
-    "Der Shop blockt die Abfrage, hat die Seite umgebaut oder fuehrt das Geraet nicht mehr.",
-    "Die anderen Shops laufen normal weiter."
-   ],
-   "produkte": []
-  }
- ],
+ "meldungen": [],
  "uebersicht": [
   {
    "shop": "Bambu Lab Store (US-Ansicht)",
@@ -52,6 +40,29 @@
      "bestpreis": "1.469,00 USD",
      "verfuegbar": "ja",
      "url": "https://us.store.bambulab.com/products/refurbished-bambu-lab-h2d-3d-printer?id=776282589202808834"
+    }
+   ]
+  },
+  {
+   "shop": "3Dmensionals",
+   "produkte": [
+    {
+     "name": "Bambu Lab H2D 3D Drucker (H2D)",
+     "jetzt": "1.499,00 EUR",
+     "vorher": null,
+     "rabatt": null,
+     "bestpreis": "1.499,00 EUR",
+     "verfuegbar": "ja",
+     "url": "https://www.3dmensionals.de/bambu-lab-h2d-3d-drucker-6055#attribute_values=4072"
+    },
+    {
+     "name": "Bambu Lab H2D 3D Drucker (H2D AMS Combo)",
+     "jetzt": "1.699,00 EUR",
+     "vorher": null,
+     "rabatt": null,
+     "bestpreis": "1.699,00 EUR",
+     "verfuegbar": "ja",
+     "url": "https://www.3dmensionals.de/bambu-lab-h2d-3d-drucker-6055#attribute_values=4073"
     }
    ]
   }
