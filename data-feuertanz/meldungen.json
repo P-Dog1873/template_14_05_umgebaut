@@ -1,20 +1,6 @@
 {
  "datum": "2027-01-01",
- "meldungen": [
-  {
-   "typ": "aenderung",
-   "quelle": "feuertanz-festival.com",
-   "url": "https://www.feuertanz-festival.com/tickets.html",
-   "titel": "feuertanz-festival.com: Ticketseite umformuliert",
-   "gruende": [
-    "Auf der Seite hat sich etwas zum Thema Karten geaendert, ohne dass die Wache daraus schon eine Kaufgelegenheit lesen kann.",
-    "+ \"Abenberg bei Nürnberg Nach oben Facebook Instagram Navigation überspringen Home Programm Tickets Infos Mittelalter History © Copyright 2027 by Concertbüro Franken\"",
-    "- \"Abenberg bei Nürnberg Nach oben Facebook Instagram Navigation überspringen Home Programm Tickets Infos Mittelalter History © Copyright 2026 by Concertbüro Franken\"",
-    "Bitte selbst nachsehen - vielleicht ist es eine neue Formulierung, die die Wache noch nicht kennt."
-   ],
-   "produkte": []
-  }
- ],
+ "meldungen": [],
  "stand": [
   {
    "ausgabe": "2027",
