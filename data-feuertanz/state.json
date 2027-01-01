@@ -3,11 +3,11 @@
  "quellen": {
   "offiziell": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-12-31"
+   "zuletztDaten": "2027-01-01"
   },
   "concertbuero": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-12-31"
+   "zuletztDaten": "2027-01-01"
   },
   "eventim": {
    "ausfaelle": 13,
@@ -16,7 +16,7 @@
   },
   "reservix": {
    "ausfaelle": 0,
-   "zuletztDaten": "2026-12-31"
+   "zuletztDaten": "2027-01-01"
   }
  },
  "ausgaben": {
@@ -36,7 +36,7 @@
   }
  },
  "ticketSaetze": [
-  "Abenberg bei Nürnberg Nach oben Facebook Instagram Navigation überspringen Home Programm Tickets Infos Mittelalter History © Copyright 2026 by Concertbüro Franken",
+  "Abenberg bei Nürnberg Nach oben Facebook Instagram Navigation überspringen Home Programm Tickets Infos Mittelalter History © Copyright 2027 by Concertbüro Franken",
   "Es werden auch an der Abendkasse keine Tickets mehr erhältlich sein.",
   "Euer Eric AUSVERKAUFT!",
   "Feuertanz Festival Tickets You are using an outdated browser.",
@@ -49,6 +49,6 @@
   "überspringen Home Programm Tickets Infos Einlassinfos Anfahrt Camping Ritteressen Die Burg Die Museen Mittelalter Markt Festival History Fotos Videos Facebook Instagram PROGRAMM Bands Einlass:",
   "überspringen Home Programm Tickets Infos Einlassinfos Anfahrt Camping Ritteressen Die Burg Die Museen Mittelalter Markt Festival History Fotos Videos Facebook Instagram TICKETS AUSVERKAUFT!"
  ],
- "tag": "2026-12-31",
- "letzterLauf": "2026-12-31T03:02:04.078Z"
+ "tag": "2027-01-01",
+ "letzterLauf": "2027-01-01T00:22:25.245Z"
 }
